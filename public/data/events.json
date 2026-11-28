@@ -1,5 +1,318 @@
 [
   {
+    "id": "follower_gained:mochiwqq:2026-11-28T20:13:24.781Z",
+    "type": "follower_gained",
+    "login": "Mochiwqq",
+    "htmlUrl": "https://github.com/Mochiwqq",
+    "happenedAt": "2026-11-28T20:13:24.781Z"
+  },
+  {
+    "id": "follower_lost:ftn-imran:2026-11-28T20:13:24.781Z",
+    "type": "follower_lost",
+    "login": "ftn-imran",
+    "htmlUrl": "https://github.com/ftn-imran",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:git-fed:2026-11-28T20:13:24.781Z",
+    "type": "follower_lost",
+    "login": "Git-FED",
+    "htmlUrl": "https://github.com/Git-FED",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": "active",
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:greeniskawaii:2026-11-28T20:13:24.781Z",
+    "type": "follower_lost",
+    "login": "greeniskawaii",
+    "htmlUrl": "https://github.com/greeniskawaii",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:mohdshamii:2026-11-28T20:13:24.781Z",
+    "type": "follower_lost",
+    "login": "mohdshamii",
+    "htmlUrl": "https://github.com/mohdshamii",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:aatifaaofficial:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "aatifaaofficial",
+    "htmlUrl": "https://github.com/aatifaaofficial",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:activescott:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "activescott",
+    "htmlUrl": "https://github.com/activescott",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:alberttsegl:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "alberttsegl",
+    "htmlUrl": "https://github.com/alberttsegl",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:andreichenchik:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "andreichenchik",
+    "htmlUrl": "https://github.com/andreichenchik",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:annamusavi:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "annamusavi",
+    "htmlUrl": "https://github.com/annamusavi",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:atsumo:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "atsumo",
+    "htmlUrl": "https://github.com/atsumo",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:carrington-dev:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "Carrington-dev",
+    "htmlUrl": "https://github.com/Carrington-dev",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:codespapers6:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "codespapers6",
+    "htmlUrl": "https://github.com/codespapers6",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:danielschwart:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "DanielSchwart",
+    "htmlUrl": "https://github.com/DanielSchwart",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:delafupra:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "Delafupra",
+    "htmlUrl": "https://github.com/Delafupra",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:dev-engineer333:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "dev-engineer333",
+    "htmlUrl": "https://github.com/dev-engineer333",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:finly:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "finly",
+    "htmlUrl": "https://github.com/finly",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:florianbachmann:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "florianbachmann",
+    "htmlUrl": "https://github.com/florianbachmann",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:fryankarangora:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "Fryankarangora",
+    "htmlUrl": "https://github.com/Fryankarangora",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:futseyi:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "FuTseYi",
+    "htmlUrl": "https://github.com/FuTseYi",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:git-fed:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "Git-FED",
+    "htmlUrl": "https://github.com/Git-FED",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": "active",
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:jasonpriem:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "jasonpriem",
+    "htmlUrl": "https://github.com/jasonpriem",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:jeallz:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "jeallz",
+    "htmlUrl": "https://github.com/jeallz",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:kabirkhanuja:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "KabirKhanuja",
+    "htmlUrl": "https://github.com/KabirKhanuja",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:kasunhgamage:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "KasunHGamage",
+    "htmlUrl": "https://github.com/KasunHGamage",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:legion-zver:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "legion-zver",
+    "htmlUrl": "https://github.com/legion-zver",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:nesffer:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "nesffer",
+    "htmlUrl": "https://github.com/nesffer",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:nidakayaduman:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "nidakayaduman",
+    "htmlUrl": "https://github.com/nidakayaduman",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:nihilismapp:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "nihilismapp",
+    "htmlUrl": "https://github.com/nihilismapp",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:rahularya98:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "rahularya98",
+    "htmlUrl": "https://github.com/rahularya98",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:rizhiylabr2023:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "rizhiylabr2023",
+    "htmlUrl": "https://github.com/rizhiylabr2023",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:salauddinnnn:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "Salauddinnnn",
+    "htmlUrl": "https://github.com/Salauddinnnn",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:soham639:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "soham639",
+    "htmlUrl": "https://github.com/soham639",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:theexgenesis:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "TheExGenesis",
+    "htmlUrl": "https://github.com/TheExGenesis",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:wiliangodoy96-sys:2026-11-28T20:13:24.781Z",
+    "type": "you_unfollowed",
+    "login": "wiliangodoy96-sys",
+    "htmlUrl": "https://github.com/wiliangodoy96-sys",
+    "happenedAt": "2026-11-28T20:13:24.781Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_gained:harshanand143:2026-11-28T07:57:37.547Z",
     "type": "follower_gained",
     "login": "HarshAnand143",
@@ -12282,54 +12595,6 @@
     "login": "ProwlTactics",
     "htmlUrl": "https://github.com/ProwlTactics",
     "happenedAt": "2026-08-30T21:11:17.704Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:bassiebioomington:2026-08-30T16:44:53.543Z",
-    "type": "follower_gained",
-    "login": "bassiebIoomington",
-    "htmlUrl": "https://github.com/bassiebIoomington",
-    "happenedAt": "2026-08-30T16:44:53.543Z"
-  },
-  {
-    "id": "follower_gained:theroadofstars:2026-08-30T16:44:53.543Z",
-    "type": "follower_gained",
-    "login": "THEROADOFSTARS",
-    "htmlUrl": "https://github.com/THEROADOFSTARS",
-    "happenedAt": "2026-08-30T16:44:53.543Z"
-  },
-  {
-    "id": "follower_lost:timebalancedepartment:2026-08-30T16:44:53.543Z",
-    "type": "follower_lost",
-    "login": "timebalancedepartment",
-    "htmlUrl": "https://github.com/timebalancedepartment",
-    "happenedAt": "2026-08-30T16:44:53.543Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_lost:tixful:2026-08-30T16:44:53.543Z",
-    "type": "follower_lost",
-    "login": "tixful",
-    "htmlUrl": "https://github.com/tixful",
-    "happenedAt": "2026-08-30T16:44:53.543Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:mominyar:2026-08-30T11:58:57.036Z",
-    "type": "follower_gained",
-    "login": "Mominyar",
-    "htmlUrl": "https://github.com/Mominyar",
-    "happenedAt": "2026-08-30T11:58:57.036Z"
-  },
-  {
-    "id": "follower_lost:atadurdyyewserdar:2026-08-30T11:58:57.036Z",
-    "type": "follower_lost",
-    "login": "atadurdyyewserdar",
-    "htmlUrl": "https://github.com/atadurdyyewserdar",
-    "happenedAt": "2026-08-30T11:58:57.036Z",
     "accountStatus": null,
     "isDeleted": false
   }
