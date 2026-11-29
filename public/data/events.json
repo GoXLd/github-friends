@@ -12565,37 +12565,5 @@
     "happenedAt": "2026-08-31T13:59:49.865Z",
     "accountStatus": "deleted",
     "isDeleted": true
-  },
-  {
-    "id": "follower_gained:yurlduo:2026-08-31T05:43:05.522Z",
-    "type": "follower_gained",
-    "login": "yurlduo",
-    "htmlUrl": "https://github.com/yurlduo",
-    "happenedAt": "2026-08-31T05:43:05.522Z"
-  },
-  {
-    "id": "follower_lost:yuritrait:2026-08-31T05:43:05.522Z",
-    "type": "follower_lost",
-    "login": "yuritrait",
-    "htmlUrl": "https://github.com/yuritrait",
-    "happenedAt": "2026-08-31T05:43:05.522Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_followed:automobileenthusiast:2026-08-30T21:11:17.704Z",
-    "type": "you_followed",
-    "login": "AutomobileEnthusiast",
-    "htmlUrl": "https://github.com/AutomobileEnthusiast",
-    "happenedAt": "2026-08-30T21:11:17.704Z"
-  },
-  {
-    "id": "you_unfollowed:prowltactics:2026-08-30T21:11:17.704Z",
-    "type": "you_unfollowed",
-    "login": "ProwlTactics",
-    "htmlUrl": "https://github.com/ProwlTactics",
-    "happenedAt": "2026-08-30T21:11:17.704Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
