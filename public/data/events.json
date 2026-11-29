@@ -1,5 +1,14 @@
 [
   {
+    "id": "follower_lost:harshanand143:2026-11-29T20:38:31.713Z",
+    "type": "follower_lost",
+    "login": "HarshAnand143",
+    "htmlUrl": "https://github.com/HarshAnand143",
+    "happenedAt": "2026-11-29T20:38:31.713Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_gained:mochiwqq:2026-11-28T20:13:24.781Z",
     "type": "follower_gained",
     "login": "Mochiwqq",
@@ -12524,46 +12533,5 @@
     "happenedAt": "2026-08-31T22:53:55.617Z",
     "accountStatus": null,
     "isDeleted": false
-  },
-  {
-    "id": "follower_gained:haurushiro:2026-08-31T13:59:49.865Z",
-    "type": "follower_gained",
-    "login": "HauruShiro",
-    "htmlUrl": "https://github.com/HauruShiro",
-    "happenedAt": "2026-08-31T13:59:49.865Z"
-  },
-  {
-    "id": "follower_lost:rikenpatel20:2026-08-31T13:59:49.865Z",
-    "type": "follower_lost",
-    "login": "rikenpatel20",
-    "htmlUrl": "https://github.com/rikenpatel20",
-    "happenedAt": "2026-08-31T13:59:49.865Z",
-    "accountStatus": "deleted",
-    "isDeleted": true
-  },
-  {
-    "id": "follower_lost:yzhang-master:2026-08-31T13:59:49.865Z",
-    "type": "follower_lost",
-    "login": "yzhang-master",
-    "htmlUrl": "https://github.com/yzhang-master",
-    "happenedAt": "2026-08-31T13:59:49.865Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_followed:haurushiro:2026-08-31T13:59:49.865Z",
-    "type": "you_followed",
-    "login": "HauruShiro",
-    "htmlUrl": "https://github.com/HauruShiro",
-    "happenedAt": "2026-08-31T13:59:49.865Z"
-  },
-  {
-    "id": "you_unfollowed:rikenpatel20:2026-08-31T13:59:49.865Z",
-    "type": "you_unfollowed",
-    "login": "rikenpatel20",
-    "htmlUrl": "https://github.com/rikenpatel20",
-    "happenedAt": "2026-08-31T13:59:49.865Z",
-    "accountStatus": "deleted",
-    "isDeleted": true
   }
 ]
