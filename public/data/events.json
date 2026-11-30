@@ -12517,21 +12517,5 @@
     "happenedAt": "2026-09-01T11:43:58.585Z",
     "accountStatus": null,
     "isDeleted": false
-  },
-  {
-    "id": "follower_gained:welrd0:2026-08-31T22:53:55.617Z",
-    "type": "follower_gained",
-    "login": "WElRD0",
-    "htmlUrl": "https://github.com/WElRD0",
-    "happenedAt": "2026-08-31T22:53:55.617Z"
-  },
-  {
-    "id": "follower_lost:l0ve-hate:2026-08-31T22:53:55.617Z",
-    "type": "follower_lost",
-    "login": "l0ve-hate",
-    "htmlUrl": "https://github.com/l0ve-hate",
-    "happenedAt": "2026-08-31T22:53:55.617Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
