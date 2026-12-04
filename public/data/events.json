@@ -1,5 +1,12 @@
 [
   {
+    "id": "follower_gained:synkotlg:2026-12-04T07:59:38.300Z",
+    "type": "follower_gained",
+    "login": "synkotlg",
+    "htmlUrl": "https://github.com/synkotlg",
+    "happenedAt": "2026-12-04T07:59:38.300Z"
+  },
+  {
     "id": "follower_gained:blandskron:2026-12-03T07:39:40.835Z",
     "type": "follower_gained",
     "login": "Blandskron",
@@ -11837,127 +11844,5 @@
     "login": "MrAbdulSamadDEV",
     "htmlUrl": "https://github.com/MrAbdulSamadDEV",
     "happenedAt": "2026-09-05T10:41:00.224Z"
-  },
-  {
-    "id": "you_unfollowed:feresouerfelli:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "feresouerfelli",
-    "htmlUrl": "https://github.com/feresouerfelli",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:han-gr:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "Han-GR",
-    "htmlUrl": "https://github.com/Han-GR",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:jaichand20:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "Jaichand20",
-    "htmlUrl": "https://github.com/Jaichand20",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:kartikey-gupta826:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "Kartikey-Gupta826",
-    "htmlUrl": "https://github.com/Kartikey-Gupta826",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:kikonstantin:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "KIKonstantin",
-    "htmlUrl": "https://github.com/KIKonstantin",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:lichanghao:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "lichanghao",
-    "htmlUrl": "https://github.com/lichanghao",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:michael99hernan:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "michael99hernan",
-    "htmlUrl": "https://github.com/michael99hernan",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:paulpierre:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "paulpierre",
-    "htmlUrl": "https://github.com/paulpierre",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:sheetal-patel17:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "Sheetal-Patel17",
-    "htmlUrl": "https://github.com/Sheetal-Patel17",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:zzr-china:2026-09-05T04:35:59.816Z",
-    "type": "you_unfollowed",
-    "login": "ZZR-china",
-    "htmlUrl": "https://github.com/ZZR-china",
-    "happenedAt": "2026-09-05T04:35:59.816Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:devx1113:2026-09-04T20:48:38.882Z",
-    "type": "follower_gained",
-    "login": "devx1113",
-    "htmlUrl": "https://github.com/devx1113",
-    "happenedAt": "2026-09-04T20:48:38.882Z"
-  },
-  {
-    "id": "follower_lost:jason15xen:2026-09-04T20:48:38.882Z",
-    "type": "follower_lost",
-    "login": "jason15xen",
-    "htmlUrl": "https://github.com/jason15xen",
-    "happenedAt": "2026-09-04T20:48:38.882Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_lost:op-88:2026-09-04T16:25:55.424Z",
-    "type": "follower_lost",
-    "login": "OP-88",
-    "htmlUrl": "https://github.com/OP-88",
-    "happenedAt": "2026-09-04T16:25:55.424Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:heavenlydesires:2026-09-04T11:26:49.200Z",
-    "type": "follower_gained",
-    "login": "HeavenlyDesires",
-    "htmlUrl": "https://github.com/HeavenlyDesires",
-    "happenedAt": "2026-09-04T11:26:49.200Z"
   }
 ]
