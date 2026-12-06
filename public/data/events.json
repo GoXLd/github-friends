@@ -1,5 +1,12 @@
 [
   {
+    "id": "follower_gained:peterruler:2026-12-06T20:38:52.177Z",
+    "type": "follower_gained",
+    "login": "peterruler",
+    "htmlUrl": "https://github.com/peterruler",
+    "happenedAt": "2026-12-06T20:38:52.177Z"
+  },
+  {
     "id": "follower_lost:sadra138456:2026-12-05T20:37:51.387Z",
     "type": "follower_lost",
     "login": "Sadra138456",
@@ -12008,24 +12015,6 @@
     "login": "ShekibHaidari",
     "htmlUrl": "https://github.com/ShekibHaidari",
     "happenedAt": "2026-09-07T21:33:49.533Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_lost:hlygrace:2026-09-07T12:41:45.204Z",
-    "type": "follower_lost",
-    "login": "hlygrace",
-    "htmlUrl": "https://github.com/hlygrace",
-    "happenedAt": "2026-09-07T12:41:45.204Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_lost:taraknath341:2026-09-07T12:41:45.204Z",
-    "type": "follower_lost",
-    "login": "taraknath341",
-    "htmlUrl": "https://github.com/taraknath341",
-    "happenedAt": "2026-09-07T12:41:45.204Z",
     "accountStatus": null,
     "isDeleted": false
   }
