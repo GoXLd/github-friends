@@ -12028,21 +12028,5 @@
     "happenedAt": "2026-09-07T12:41:45.204Z",
     "accountStatus": null,
     "isDeleted": false
-  },
-  {
-    "id": "follower_gained:pizza-sim:2026-09-07T04:49:05.294Z",
-    "type": "follower_gained",
-    "login": "PIZZA-SIM",
-    "htmlUrl": "https://github.com/PIZZA-SIM",
-    "happenedAt": "2026-09-07T04:49:05.294Z"
-  },
-  {
-    "id": "follower_lost:wobbledogs:2026-09-07T04:49:05.294Z",
-    "type": "follower_lost",
-    "login": "WOBBLEDOGS",
-    "htmlUrl": "https://github.com/WOBBLEDOGS",
-    "happenedAt": "2026-09-07T04:49:05.294Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
