@@ -1,5 +1,73 @@
 [
   {
+    "id": "follower_gained:nice-monster:2026-12-10T03:13:55.024Z",
+    "type": "follower_gained",
+    "login": "nice-monster",
+    "htmlUrl": "https://github.com/nice-monster",
+    "happenedAt": "2026-12-10T03:13:55.024Z"
+  },
+  {
+    "id": "follower_gained:rubybunnie:2026-12-10T03:13:55.024Z",
+    "type": "follower_gained",
+    "login": "rubybunnie",
+    "htmlUrl": "https://github.com/rubybunnie",
+    "happenedAt": "2026-12-10T03:13:55.024Z"
+  },
+  {
+    "id": "follower_lost:akobir-s:2026-12-10T03:13:55.024Z",
+    "type": "follower_lost",
+    "login": "akobir-s",
+    "htmlUrl": "https://github.com/akobir-s",
+    "happenedAt": "2026-12-10T03:13:55.024Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:dovvnloading:2026-12-10T03:13:55.024Z",
+    "type": "follower_lost",
+    "login": "dovvnloading",
+    "htmlUrl": "https://github.com/dovvnloading",
+    "happenedAt": "2026-12-10T03:13:55.024Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:egoisticego:2026-12-10T03:13:55.024Z",
+    "type": "follower_lost",
+    "login": "egoisticego",
+    "htmlUrl": "https://github.com/egoisticego",
+    "happenedAt": "2026-12-10T03:13:55.024Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:hollylace:2026-12-10T03:13:55.024Z",
+    "type": "follower_lost",
+    "login": "hollylace",
+    "htmlUrl": "https://github.com/hollylace",
+    "happenedAt": "2026-12-10T03:13:55.024Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:salikhussain71-code:2026-12-10T03:13:55.024Z",
+    "type": "follower_lost",
+    "login": "salikhussain71-code",
+    "htmlUrl": "https://github.com/salikhussain71-code",
+    "happenedAt": "2026-12-10T03:13:55.024Z",
+    "accountStatus": "deleted",
+    "isDeleted": true
+  },
+  {
+    "id": "you_unfollowed:salikhussain71-code:2026-12-10T03:13:55.024Z",
+    "type": "you_unfollowed",
+    "login": "salikhussain71-code",
+    "htmlUrl": "https://github.com/salikhussain71-code",
+    "happenedAt": "2026-12-10T03:13:55.024Z",
+    "accountStatus": "deleted",
+    "isDeleted": true
+  },
+  {
     "id": "follower_gained:bmxv:2026-12-09T11:35:45.870Z",
     "type": "follower_gained",
     "login": "bmxv",
