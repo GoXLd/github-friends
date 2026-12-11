@@ -1,5 +1,12 @@
 [
   {
+    "id": "follower_gained:sendpm:2026-12-11T15:17:26.986Z",
+    "type": "follower_gained",
+    "login": "sendpm",
+    "htmlUrl": "https://github.com/sendpm",
+    "happenedAt": "2026-12-11T15:17:26.986Z"
+  },
+  {
     "id": "you_unfollowed:ahnoledge:2026-12-10T22:58:07.988Z",
     "type": "you_unfollowed",
     "login": "Ahnoledge",
@@ -11134,29 +11141,6 @@
     "login": "ZegatLord",
     "htmlUrl": "https://github.com/ZegatLord",
     "happenedAt": "2026-09-12T15:35:27.932Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:dineshsinghdhami:2026-09-12T04:41:18.428Z",
-    "type": "follower_gained",
-    "login": "dineshsinghdhami",
-    "htmlUrl": "https://github.com/dineshsinghdhami",
-    "happenedAt": "2026-09-12T04:41:18.428Z"
-  },
-  {
-    "id": "follower_gained:tokar96821:2026-09-12T04:41:18.428Z",
-    "type": "follower_gained",
-    "login": "tokar96821",
-    "htmlUrl": "https://github.com/tokar96821",
-    "happenedAt": "2026-09-12T04:41:18.428Z"
-  },
-  {
-    "id": "follower_lost:meta-success:2026-09-12T04:41:18.428Z",
-    "type": "follower_lost",
-    "login": "meta-success",
-    "htmlUrl": "https://github.com/meta-success",
-    "happenedAt": "2026-09-12T04:41:18.428Z",
     "accountStatus": null,
     "isDeleted": false
   }
