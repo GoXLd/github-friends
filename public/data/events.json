@@ -1,5 +1,53 @@
 [
   {
+    "id": "follower_gained:arynull:2026-12-13T04:35:27.037Z",
+    "type": "follower_gained",
+    "login": "arynull",
+    "htmlUrl": "https://github.com/arynull",
+    "happenedAt": "2026-12-13T04:35:27.037Z"
+  },
+  {
+    "id": "follower_gained:nai64:2026-12-13T04:35:27.037Z",
+    "type": "follower_gained",
+    "login": "Nai64",
+    "htmlUrl": "https://github.com/Nai64",
+    "happenedAt": "2026-12-13T04:35:27.037Z"
+  },
+  {
+    "id": "follower_lost:iamhoshino:2026-12-13T04:35:27.037Z",
+    "type": "follower_lost",
+    "login": "iamhoshino",
+    "htmlUrl": "https://github.com/iamhoshino",
+    "happenedAt": "2026-12-13T04:35:27.037Z",
+    "accountStatus": "deleted",
+    "isDeleted": true
+  },
+  {
+    "id": "follower_lost:malaybhai11:2026-12-13T04:35:27.037Z",
+    "type": "follower_lost",
+    "login": "Malaybhai11",
+    "htmlUrl": "https://github.com/Malaybhai11",
+    "happenedAt": "2026-12-13T04:35:27.037Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_followed:nai64:2026-12-13T04:35:27.037Z",
+    "type": "you_followed",
+    "login": "Nai64",
+    "htmlUrl": "https://github.com/Nai64",
+    "happenedAt": "2026-12-13T04:35:27.037Z"
+  },
+  {
+    "id": "you_unfollowed:iamhoshino:2026-12-13T04:35:27.037Z",
+    "type": "you_unfollowed",
+    "login": "iamhoshino",
+    "htmlUrl": "https://github.com/iamhoshino",
+    "happenedAt": "2026-12-13T04:35:27.037Z",
+    "accountStatus": "deleted",
+    "isDeleted": true
+  },
+  {
     "id": "follower_gained:iamhoshino:2026-12-12T09:42:11.464Z",
     "type": "follower_gained",
     "login": "iamhoshino",
@@ -10284,50 +10332,6 @@
     "login": "ynslmz",
     "htmlUrl": "https://github.com/ynslmz",
     "happenedAt": "2026-09-14T12:56:37.610Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:flam3reav3r:2026-09-13T16:23:45.370Z",
-    "type": "follower_gained",
-    "login": "FLAM3REAV3R",
-    "htmlUrl": "https://github.com/FLAM3REAV3R",
-    "happenedAt": "2026-09-13T16:23:45.370Z"
-  },
-  {
-    "id": "follower_gained:okaysleepy:2026-09-13T16:23:45.370Z",
-    "type": "follower_gained",
-    "login": "OkaySleepy",
-    "htmlUrl": "https://github.com/OkaySleepy",
-    "happenedAt": "2026-09-13T16:23:45.370Z"
-  },
-  {
-    "id": "follower_gained:ardasheart:2026-09-13T11:58:43.550Z",
-    "type": "follower_gained",
-    "login": "ardasheart",
-    "htmlUrl": "https://github.com/ardasheart",
-    "happenedAt": "2026-09-13T11:58:43.550Z"
-  },
-  {
-    "id": "follower_gained:efeozanakay:2026-09-13T11:58:43.550Z",
-    "type": "follower_gained",
-    "login": "efeozanakay",
-    "htmlUrl": "https://github.com/efeozanakay",
-    "happenedAt": "2026-09-13T11:58:43.550Z"
-  },
-  {
-    "id": "follower_gained:marcuz-apl:2026-09-13T11:58:43.550Z",
-    "type": "follower_gained",
-    "login": "marcuz-apl",
-    "htmlUrl": "https://github.com/marcuz-apl",
-    "happenedAt": "2026-09-13T11:58:43.550Z"
-  },
-  {
-    "id": "follower_lost:dearda:2026-09-13T11:58:43.550Z",
-    "type": "follower_lost",
-    "login": "dearda",
-    "htmlUrl": "https://github.com/dearda",
-    "happenedAt": "2026-09-13T11:58:43.550Z",
     "accountStatus": null,
     "isDeleted": false
   }
