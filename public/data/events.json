@@ -9452,51 +9452,5 @@
     "happenedAt": "2026-09-22T05:05:03.172Z",
     "accountStatus": "deleted",
     "isDeleted": true
-  },
-  {
-    "id": "follower_gained:bariewakjira-coder:2026-09-20T20:53:24.064Z",
-    "type": "follower_gained",
-    "login": "bariewakjira-coder",
-    "htmlUrl": "https://github.com/bariewakjira-coder",
-    "happenedAt": "2026-09-20T20:53:24.064Z"
-  },
-  {
-    "id": "follower_gained:promodhvkumar:2026-09-20T20:53:24.064Z",
-    "type": "follower_gained",
-    "login": "promodhvkumar",
-    "htmlUrl": "https://github.com/promodhvkumar",
-    "happenedAt": "2026-09-20T20:53:24.064Z"
-  },
-  {
-    "id": "follower_gained:sparth292:2026-09-20T20:53:24.064Z",
-    "type": "follower_gained",
-    "login": "sparth292",
-    "htmlUrl": "https://github.com/sparth292",
-    "happenedAt": "2026-09-20T20:53:24.064Z"
-  },
-  {
-    "id": "follower_lost:mominyar:2026-09-20T20:53:24.064Z",
-    "type": "follower_lost",
-    "login": "Mominyar",
-    "htmlUrl": "https://github.com/Mominyar",
-    "happenedAt": "2026-09-20T20:53:24.064Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:rickcest:2026-09-20T16:12:17.280Z",
-    "type": "follower_gained",
-    "login": "rickcest",
-    "htmlUrl": "https://github.com/rickcest",
-    "happenedAt": "2026-09-20T16:12:17.280Z"
-  },
-  {
-    "id": "follower_lost:hizashiyamada:2026-09-20T16:12:17.280Z",
-    "type": "follower_lost",
-    "login": "HizashiYamada",
-    "htmlUrl": "https://github.com/HizashiYamada",
-    "happenedAt": "2026-09-20T16:12:17.280Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
