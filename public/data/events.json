@@ -9420,37 +9420,5 @@
     "happenedAt": "2026-09-22T17:00:38.314Z",
     "accountStatus": null,
     "isDeleted": false
-  },
-  {
-    "id": "follower_gained:tahaelfitouri:2026-09-22T05:05:03.172Z",
-    "type": "follower_gained",
-    "login": "tahaelfitouri",
-    "htmlUrl": "https://github.com/tahaelfitouri",
-    "happenedAt": "2026-09-22T05:05:03.172Z"
-  },
-  {
-    "id": "follower_lost:tahaelfit17:2026-09-22T05:05:03.172Z",
-    "type": "follower_lost",
-    "login": "tahaelfit17",
-    "htmlUrl": "https://github.com/tahaelfit17",
-    "happenedAt": "2026-09-22T05:05:03.172Z",
-    "accountStatus": "deleted",
-    "isDeleted": true
-  },
-  {
-    "id": "you_followed:tahaelfitouri:2026-09-22T05:05:03.172Z",
-    "type": "you_followed",
-    "login": "tahaelfitouri",
-    "htmlUrl": "https://github.com/tahaelfitouri",
-    "happenedAt": "2026-09-22T05:05:03.172Z"
-  },
-  {
-    "id": "you_unfollowed:tahaelfit17:2026-09-22T05:05:03.172Z",
-    "type": "you_unfollowed",
-    "login": "tahaelfit17",
-    "htmlUrl": "https://github.com/tahaelfit17",
-    "happenedAt": "2026-09-22T05:05:03.172Z",
-    "accountStatus": "deleted",
-    "isDeleted": true
   }
 ]
