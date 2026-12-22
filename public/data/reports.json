@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T00:44:22.135Z",
+  "generatedAt": "2026-12-22T14:14:54.648Z",
   "username": "GoXLd",
   "followBackWindowDays": 7,
   "friendInactiveDays": 60,
@@ -9,38 +9,30 @@
     "limit": 5000,
     "remaining": 4989,
     "used": 11,
-    "resetAt": "2026-12-22T01:44:23.000Z"
+    "resetAt": "2026-12-22T15:14:55.000Z"
   },
   "counts": {
     "followers": 692,
-    "following": 396,
-    "followerGainedSinceLast": 0,
-    "followerLostSinceLast": 0,
+    "following": 376,
+    "followerGainedSinceLast": 1,
+    "followerLostSinceLast": 1,
     "followingAddedSinceLast": 0,
-    "followingRemovedSinceLast": 0,
-    "nonReciprocalNow": 140,
+    "followingRemovedSinceLast": 20,
+    "nonReciprocalNow": 120,
     "followersNotFollowingNow": 436,
     "mutualFollowersNow": 256,
-    "staleFriendCandidates": 101,
+    "staleFriendCandidates": 102,
     "deletedAccountsSinceLast": 0,
-    "staleCandidates": 138,
+    "staleCandidates": 118,
     "ignored": 0
   },
   "staleCandidates": [
-    {
-      "login": "paraggaikwad369",
-      "htmlUrl": "https://github.com/paraggaikwad369",
-      "firstSeenFollowingAt": "2026-08-23T02:01:15.857Z",
-      "firstSeenNonReciprocalAt": "2026-08-23T02:01:15.857Z",
-      "daysWaiting": 120.95,
-      "ignored": false
-    },
     {
       "login": "jassand",
       "htmlUrl": "https://github.com/jassand",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -48,7 +40,7 @@
       "htmlUrl": "https://github.com/linjunpop",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -56,7 +48,7 @@
       "htmlUrl": "https://github.com/Matt2012",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -64,7 +56,7 @@
       "htmlUrl": "https://github.com/mgratzer",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -72,7 +64,7 @@
       "htmlUrl": "https://github.com/nated",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -80,7 +72,7 @@
       "htmlUrl": "https://github.com/vcolombo",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -88,7 +80,7 @@
       "htmlUrl": "https://github.com/bernaferrari",
       "firstSeenFollowingAt": "2026-10-25T16:29:38.154Z",
       "firstSeenNonReciprocalAt": "2026-10-25T16:29:38.154Z",
-      "daysWaiting": 57.34,
+      "daysWaiting": 57.91,
       "ignored": false
     },
     {
@@ -96,7 +88,7 @@
       "htmlUrl": "https://github.com/dlbuckley",
       "firstSeenFollowingAt": "2026-10-25T16:29:38.154Z",
       "firstSeenNonReciprocalAt": "2026-10-25T16:29:38.154Z",
-      "daysWaiting": 57.34,
+      "daysWaiting": 57.91,
       "ignored": false
     },
     {
@@ -104,7 +96,7 @@
       "htmlUrl": "https://github.com/Salimlou",
       "firstSeenFollowingAt": "2026-10-25T16:29:38.154Z",
       "firstSeenNonReciprocalAt": "2026-10-25T16:29:38.154Z",
-      "daysWaiting": 57.34,
+      "daysWaiting": 57.91,
       "ignored": false
     },
     {
@@ -112,7 +104,7 @@
       "htmlUrl": "https://github.com/dd28703",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-10-27T22:20:01.792Z",
-      "daysWaiting": 55.1,
+      "daysWaiting": 55.66,
       "ignored": false
     },
     {
@@ -120,7 +112,7 @@
       "htmlUrl": "https://github.com/deathblock",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-10-27T22:20:01.792Z",
-      "daysWaiting": 55.1,
+      "daysWaiting": 55.66,
       "ignored": false
     },
     {
@@ -128,7 +120,7 @@
       "htmlUrl": "https://github.com/Luo-Yihang",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-10-27T22:20:01.792Z",
-      "daysWaiting": 55.1,
+      "daysWaiting": 55.66,
       "ignored": false
     },
     {
@@ -136,7 +128,7 @@
       "htmlUrl": "https://github.com/ana-cassia-invernizzi",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -144,7 +136,7 @@
       "htmlUrl": "https://github.com/BraVRom",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -152,7 +144,7 @@
       "htmlUrl": "https://github.com/changying00",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -160,7 +152,7 @@
       "htmlUrl": "https://github.com/donodev95",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -168,7 +160,7 @@
       "htmlUrl": "https://github.com/jhhonzc",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -176,15 +168,7 @@
       "htmlUrl": "https://github.com/kartoff-an",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
-      "ignored": false
-    },
-    {
-      "login": "m1lllannn",
-      "htmlUrl": "https://github.com/m1lllannn",
-      "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
-      "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -192,7 +176,7 @@
       "htmlUrl": "https://github.com/ManaseM",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -200,7 +184,7 @@
       "htmlUrl": "https://github.com/TranscendSky",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -208,15 +192,7 @@
       "htmlUrl": "https://github.com/tubalu",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
-      "ignored": false
-    },
-    {
-      "login": "JoschuaSchneider",
-      "htmlUrl": "https://github.com/JoschuaSchneider",
-      "firstSeenFollowingAt": "2026-11-02T21:44:39.120Z",
-      "firstSeenNonReciprocalAt": "2026-11-02T21:44:39.120Z",
-      "daysWaiting": 49.12,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -224,7 +200,7 @@
       "htmlUrl": "https://github.com/kimjinhyuk",
       "firstSeenFollowingAt": "2026-11-02T21:44:39.120Z",
       "firstSeenNonReciprocalAt": "2026-11-02T21:44:39.120Z",
-      "daysWaiting": 49.12,
+      "daysWaiting": 49.69,
       "ignored": false
     },
     {
@@ -232,7 +208,7 @@
       "htmlUrl": "https://github.com/Akings9",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -240,15 +216,7 @@
       "htmlUrl": "https://github.com/cam1911",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
-      "ignored": false
-    },
-    {
-      "login": "Danielsparker",
-      "htmlUrl": "https://github.com/Danielsparker",
-      "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -256,15 +224,7 @@
       "htmlUrl": "https://github.com/GiaBao0510",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
-      "ignored": false
-    },
-    {
-      "login": "higinomatheus",
-      "htmlUrl": "https://github.com/higinomatheus",
-      "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -272,7 +232,7 @@
       "htmlUrl": "https://github.com/javendia",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -280,7 +240,7 @@
       "htmlUrl": "https://github.com/kouoji",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -288,7 +248,7 @@
       "htmlUrl": "https://github.com/milanbaria2610",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -296,7 +256,7 @@
       "htmlUrl": "https://github.com/siyon21",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -304,7 +264,7 @@
       "htmlUrl": "https://github.com/steffano-da-cruz",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -312,23 +272,7 @@
       "htmlUrl": "https://github.com/ahmed-hassan19",
       "firstSeenFollowingAt": "2026-11-06T19:28:35.775Z",
       "firstSeenNonReciprocalAt": "2026-11-06T19:28:35.775Z",
-      "daysWaiting": 45.22,
-      "ignored": false
-    },
-    {
-      "login": "mickadesign",
-      "htmlUrl": "https://github.com/mickadesign",
-      "firstSeenFollowingAt": "2026-11-06T19:28:35.775Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T19:28:35.775Z",
-      "daysWaiting": 45.22,
-      "ignored": false
-    },
-    {
-      "login": "pragnyack7-byte",
-      "htmlUrl": "https://github.com/pragnyack7-byte",
-      "firstSeenFollowingAt": "2026-11-06T19:28:35.775Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T19:28:35.775Z",
-      "daysWaiting": 45.22,
+      "daysWaiting": 45.78,
       "ignored": false
     },
     {
@@ -336,7 +280,7 @@
       "htmlUrl": "https://github.com/abhisheknaiidu",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -344,7 +288,7 @@
       "htmlUrl": "https://github.com/aicodeking",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -352,7 +296,7 @@
       "htmlUrl": "https://github.com/CakeDev4k",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -360,7 +304,7 @@
       "htmlUrl": "https://github.com/clash-verge-rev",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -368,7 +312,7 @@
       "htmlUrl": "https://github.com/duylinh13",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -376,7 +320,7 @@
       "htmlUrl": "https://github.com/HypoX64",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -384,7 +328,7 @@
       "htmlUrl": "https://github.com/malsatin",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -392,7 +336,7 @@
       "htmlUrl": "https://github.com/morluto",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -400,15 +344,7 @@
       "htmlUrl": "https://github.com/Sor3nt",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
-      "ignored": false
-    },
-    {
-      "login": "t3dotgg",
-      "htmlUrl": "https://github.com/t3dotgg",
-      "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -416,7 +352,7 @@
       "htmlUrl": "https://github.com/unclebob",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -424,7 +360,7 @@
       "htmlUrl": "https://github.com/uxillary",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -432,15 +368,7 @@
       "htmlUrl": "https://github.com/B2Kumar03",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "dongxuyang1985",
-      "htmlUrl": "https://github.com/dongxuyang1985",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -448,7 +376,7 @@
       "htmlUrl": "https://github.com/GitDaksh",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -456,7 +384,7 @@
       "htmlUrl": "https://github.com/julirmatos",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -464,7 +392,7 @@
       "htmlUrl": "https://github.com/khr7585",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -472,7 +400,7 @@
       "htmlUrl": "https://github.com/LeKovr",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -480,15 +408,7 @@
       "htmlUrl": "https://github.com/magicmarie",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "Mujju-palaan",
-      "htmlUrl": "https://github.com/Mujju-palaan",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -496,7 +416,7 @@
       "htmlUrl": "https://github.com/paulagmborges",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -504,23 +424,7 @@
       "htmlUrl": "https://github.com/shashanksb17",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "shihabuddin-dev",
-      "htmlUrl": "https://github.com/shihabuddin-dev",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "vinnix",
-      "htmlUrl": "https://github.com/vinnix",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -528,7 +432,7 @@
       "htmlUrl": "https://github.com/wind39",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -536,7 +440,7 @@
       "htmlUrl": "https://github.com/aardappel",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -544,7 +448,7 @@
       "htmlUrl": "https://github.com/bradley-ray",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -552,23 +456,7 @@
       "htmlUrl": "https://github.com/fenghora",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "Fyphen1223",
-      "htmlUrl": "https://github.com/Fyphen1223",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "LiuMY13",
-      "htmlUrl": "https://github.com/LiuMY13",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -576,7 +464,7 @@
       "htmlUrl": "https://github.com/MauricioDevJS",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -584,7 +472,7 @@
       "htmlUrl": "https://github.com/ra7eemi",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -592,15 +480,7 @@
       "htmlUrl": "https://github.com/Ray-BaToDs",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "Silundan",
-      "htmlUrl": "https://github.com/Silundan",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -608,15 +488,7 @@
       "htmlUrl": "https://github.com/StudioBaby",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "SurajSingh5863",
-      "htmlUrl": "https://github.com/SurajSingh5863",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -624,7 +496,7 @@
       "htmlUrl": "https://github.com/victorchrollo14",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -632,7 +504,7 @@
       "htmlUrl": "https://github.com/youcefgheffari3",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -640,7 +512,7 @@
       "htmlUrl": "https://github.com/zhouyizhuo",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -648,7 +520,7 @@
       "htmlUrl": "https://github.com/alyssonlopes",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -656,7 +528,7 @@
       "htmlUrl": "https://github.com/amobiz",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -664,7 +536,7 @@
       "htmlUrl": "https://github.com/anilthummar",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -672,7 +544,7 @@
       "htmlUrl": "https://github.com/aWhalefall",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -680,7 +552,7 @@
       "htmlUrl": "https://github.com/benjrada",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -688,7 +560,7 @@
       "htmlUrl": "https://github.com/brgenius",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -696,7 +568,7 @@
       "htmlUrl": "https://github.com/CryptoCoder50",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -704,7 +576,7 @@
       "htmlUrl": "https://github.com/Dimon94",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -712,7 +584,7 @@
       "htmlUrl": "https://github.com/djdougan",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -720,7 +592,7 @@
       "htmlUrl": "https://github.com/elyulka",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -728,15 +600,7 @@
       "htmlUrl": "https://github.com/FubinEric",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "hsuehic",
-      "htmlUrl": "https://github.com/hsuehic",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -744,7 +608,7 @@
       "htmlUrl": "https://github.com/HudsonShi",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -752,7 +616,7 @@
       "htmlUrl": "https://github.com/hyber520",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -760,7 +624,7 @@
       "htmlUrl": "https://github.com/John-Boyd",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -768,7 +632,7 @@
       "htmlUrl": "https://github.com/kaafivikrant",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -776,7 +640,7 @@
       "htmlUrl": "https://github.com/kingjulian456",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -784,7 +648,7 @@
       "htmlUrl": "https://github.com/lddgithub",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -792,23 +656,7 @@
       "htmlUrl": "https://github.com/Micseb",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "mmiaa2086",
-      "htmlUrl": "https://github.com/mmiaa2086",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "nchaikalis",
-      "htmlUrl": "https://github.com/nchaikalis",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -816,15 +664,7 @@
       "htmlUrl": "https://github.com/nikos-moysiadis",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "OwnWorld",
-      "htmlUrl": "https://github.com/OwnWorld",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -832,7 +672,7 @@
       "htmlUrl": "https://github.com/Potsane",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -840,7 +680,7 @@
       "htmlUrl": "https://github.com/renanpolisciuc",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -848,7 +688,7 @@
       "htmlUrl": "https://github.com/rutul24591",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -856,7 +696,7 @@
       "htmlUrl": "https://github.com/SherryBirkin",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -864,7 +704,7 @@
       "htmlUrl": "https://github.com/SummerTimes",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -872,7 +712,7 @@
       "htmlUrl": "https://github.com/surya-teja-99",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -880,7 +720,7 @@
       "htmlUrl": "https://github.com/syntacticNaCl",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -888,7 +728,7 @@
       "htmlUrl": "https://github.com/umaim",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -896,7 +736,7 @@
       "htmlUrl": "https://github.com/vadymshymko",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -904,7 +744,7 @@
       "htmlUrl": "https://github.com/wawura",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -912,7 +752,7 @@
       "htmlUrl": "https://github.com/zhenyuanzhou",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -920,7 +760,7 @@
       "htmlUrl": "https://github.com/davepacheco",
       "firstSeenFollowingAt": "2026-11-18T07:37:56.361Z",
       "firstSeenNonReciprocalAt": "2026-11-18T07:37:56.361Z",
-      "daysWaiting": 33.71,
+      "daysWaiting": 34.28,
       "ignored": false
     },
     {
@@ -928,7 +768,7 @@
       "htmlUrl": "https://github.com/dekobon",
       "firstSeenFollowingAt": "2026-11-18T07:37:56.361Z",
       "firstSeenNonReciprocalAt": "2026-11-18T07:37:56.361Z",
-      "daysWaiting": 33.71,
+      "daysWaiting": 34.28,
       "ignored": false
     },
     {
@@ -936,7 +776,7 @@
       "htmlUrl": "https://github.com/GlitchAwakened",
       "firstSeenFollowingAt": "2026-11-18T07:37:56.361Z",
       "firstSeenNonReciprocalAt": "2026-11-18T07:37:56.361Z",
-      "daysWaiting": 33.71,
+      "daysWaiting": 34.28,
       "ignored": false
     },
     {
@@ -944,7 +784,7 @@
       "htmlUrl": "https://github.com/ahmedarif193",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -952,7 +792,7 @@
       "htmlUrl": "https://github.com/AmineKhaldi",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -960,7 +800,7 @@
       "htmlUrl": "https://github.com/crised",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -968,7 +808,7 @@
       "htmlUrl": "https://github.com/EricKohl",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -976,7 +816,7 @@
       "htmlUrl": "https://github.com/GeorgeSaussy",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -984,7 +824,7 @@
       "htmlUrl": "https://github.com/HBelusca",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -992,7 +832,7 @@
       "htmlUrl": "https://github.com/MariaVimer",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -1000,7 +840,7 @@
       "htmlUrl": "https://github.com/mattjj",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -1008,7 +848,7 @@
       "htmlUrl": "https://github.com/Oldcircle",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -1016,7 +856,7 @@
       "htmlUrl": "https://github.com/thomasbuilds",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -1024,7 +864,7 @@
       "htmlUrl": "https://github.com/tkreuzer",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -1032,7 +872,7 @@
       "htmlUrl": "https://github.com/xanderhutch",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -1040,7 +880,7 @@
       "htmlUrl": "https://github.com/a1studmuffin",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1048,7 +888,7 @@
       "htmlUrl": "https://github.com/Andrik45719",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1056,7 +896,7 @@
       "htmlUrl": "https://github.com/avenoxai",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1064,7 +904,7 @@
       "htmlUrl": "https://github.com/dalvan03",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1072,7 +912,7 @@
       "htmlUrl": "https://github.com/LauraGPT",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1080,7 +920,7 @@
       "htmlUrl": "https://github.com/make-all",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1088,7 +928,7 @@
       "htmlUrl": "https://github.com/mullvad",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1096,7 +936,7 @@
       "htmlUrl": "https://github.com/sandreialexandru",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1104,7 +944,7 @@
       "htmlUrl": "https://github.com/WiltonSF",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -1112,7 +952,7 @@
       "htmlUrl": "https://github.com/kkting2",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-12-02T02:51:28.365Z",
-      "daysWaiting": 19.91,
+      "daysWaiting": 20.47,
       "ignored": false
     },
     {
@@ -1120,7 +960,7 @@
       "htmlUrl": "https://github.com/dovvnloading",
       "firstSeenFollowingAt": "2026-07-14T14:15:39.140Z",
       "firstSeenNonReciprocalAt": "2026-12-10T03:13:55.024Z",
-      "daysWaiting": 11.9,
+      "daysWaiting": 12.46,
       "ignored": false
     },
     {
@@ -1128,25 +968,17 @@
       "htmlUrl": "https://github.com/Malaybhai11",
       "firstSeenFollowingAt": "2026-09-18T16:29:17.378Z",
       "firstSeenNonReciprocalAt": "2026-12-13T04:35:27.037Z",
-      "daysWaiting": 8.84,
+      "daysWaiting": 9.4,
       "ignored": false
     }
   ],
   "nonReciprocalNow": [
     {
-      "login": "paraggaikwad369",
-      "htmlUrl": "https://github.com/paraggaikwad369",
-      "firstSeenFollowingAt": "2026-08-23T02:01:15.857Z",
-      "firstSeenNonReciprocalAt": "2026-08-23T02:01:15.857Z",
-      "daysWaiting": 120.95,
-      "ignored": false
-    },
-    {
       "login": "jassand",
       "htmlUrl": "https://github.com/jassand",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -1154,7 +986,7 @@
       "htmlUrl": "https://github.com/linjunpop",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -1162,7 +994,7 @@
       "htmlUrl": "https://github.com/Matt2012",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -1170,7 +1002,7 @@
       "htmlUrl": "https://github.com/mgratzer",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -1178,7 +1010,7 @@
       "htmlUrl": "https://github.com/nated",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -1186,7 +1018,7 @@
       "htmlUrl": "https://github.com/vcolombo",
       "firstSeenFollowingAt": "2026-10-24T11:10:42.606Z",
       "firstSeenNonReciprocalAt": "2026-10-24T11:10:42.606Z",
-      "daysWaiting": 58.57,
+      "daysWaiting": 59.13,
       "ignored": false
     },
     {
@@ -1194,7 +1026,7 @@
       "htmlUrl": "https://github.com/bernaferrari",
       "firstSeenFollowingAt": "2026-10-25T16:29:38.154Z",
       "firstSeenNonReciprocalAt": "2026-10-25T16:29:38.154Z",
-      "daysWaiting": 57.34,
+      "daysWaiting": 57.91,
       "ignored": false
     },
     {
@@ -1202,7 +1034,7 @@
       "htmlUrl": "https://github.com/dlbuckley",
       "firstSeenFollowingAt": "2026-10-25T16:29:38.154Z",
       "firstSeenNonReciprocalAt": "2026-10-25T16:29:38.154Z",
-      "daysWaiting": 57.34,
+      "daysWaiting": 57.91,
       "ignored": false
     },
     {
@@ -1210,7 +1042,7 @@
       "htmlUrl": "https://github.com/Salimlou",
       "firstSeenFollowingAt": "2026-10-25T16:29:38.154Z",
       "firstSeenNonReciprocalAt": "2026-10-25T16:29:38.154Z",
-      "daysWaiting": 57.34,
+      "daysWaiting": 57.91,
       "ignored": false
     },
     {
@@ -1218,7 +1050,7 @@
       "htmlUrl": "https://github.com/dd28703",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-10-27T22:20:01.792Z",
-      "daysWaiting": 55.1,
+      "daysWaiting": 55.66,
       "ignored": false
     },
     {
@@ -1226,7 +1058,7 @@
       "htmlUrl": "https://github.com/deathblock",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-10-27T22:20:01.792Z",
-      "daysWaiting": 55.1,
+      "daysWaiting": 55.66,
       "ignored": false
     },
     {
@@ -1234,7 +1066,7 @@
       "htmlUrl": "https://github.com/Luo-Yihang",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-10-27T22:20:01.792Z",
-      "daysWaiting": 55.1,
+      "daysWaiting": 55.66,
       "ignored": false
     },
     {
@@ -1242,7 +1074,7 @@
       "htmlUrl": "https://github.com/ana-cassia-invernizzi",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1250,7 +1082,7 @@
       "htmlUrl": "https://github.com/BraVRom",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1258,7 +1090,7 @@
       "htmlUrl": "https://github.com/changying00",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1266,7 +1098,7 @@
       "htmlUrl": "https://github.com/donodev95",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1274,7 +1106,7 @@
       "htmlUrl": "https://github.com/jhhonzc",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1282,15 +1114,7 @@
       "htmlUrl": "https://github.com/kartoff-an",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
-      "ignored": false
-    },
-    {
-      "login": "m1lllannn",
-      "htmlUrl": "https://github.com/m1lllannn",
-      "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
-      "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1298,7 +1122,7 @@
       "htmlUrl": "https://github.com/ManaseM",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1306,7 +1130,7 @@
       "htmlUrl": "https://github.com/TranscendSky",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1314,15 +1138,7 @@
       "htmlUrl": "https://github.com/tubalu",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-10-28T22:39:34.147Z",
-      "daysWaiting": 54.09,
-      "ignored": false
-    },
-    {
-      "login": "JoschuaSchneider",
-      "htmlUrl": "https://github.com/JoschuaSchneider",
-      "firstSeenFollowingAt": "2026-11-02T21:44:39.120Z",
-      "firstSeenNonReciprocalAt": "2026-11-02T21:44:39.120Z",
-      "daysWaiting": 49.12,
+      "daysWaiting": 54.65,
       "ignored": false
     },
     {
@@ -1330,7 +1146,7 @@
       "htmlUrl": "https://github.com/kimjinhyuk",
       "firstSeenFollowingAt": "2026-11-02T21:44:39.120Z",
       "firstSeenNonReciprocalAt": "2026-11-02T21:44:39.120Z",
-      "daysWaiting": 49.12,
+      "daysWaiting": 49.69,
       "ignored": false
     },
     {
@@ -1338,7 +1154,7 @@
       "htmlUrl": "https://github.com/Akings9",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1346,15 +1162,7 @@
       "htmlUrl": "https://github.com/cam1911",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
-      "ignored": false
-    },
-    {
-      "login": "Danielsparker",
-      "htmlUrl": "https://github.com/Danielsparker",
-      "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1362,15 +1170,7 @@
       "htmlUrl": "https://github.com/GiaBao0510",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
-      "ignored": false
-    },
-    {
-      "login": "higinomatheus",
-      "htmlUrl": "https://github.com/higinomatheus",
-      "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1378,7 +1178,7 @@
       "htmlUrl": "https://github.com/javendia",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1386,7 +1186,7 @@
       "htmlUrl": "https://github.com/kouoji",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1394,7 +1194,7 @@
       "htmlUrl": "https://github.com/milanbaria2610",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1402,7 +1202,7 @@
       "htmlUrl": "https://github.com/siyon21",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1410,7 +1210,7 @@
       "htmlUrl": "https://github.com/steffano-da-cruz",
       "firstSeenFollowingAt": "2026-11-06T06:56:03.511Z",
       "firstSeenNonReciprocalAt": "2026-11-06T06:56:03.511Z",
-      "daysWaiting": 45.74,
+      "daysWaiting": 46.3,
       "ignored": false
     },
     {
@@ -1418,23 +1218,7 @@
       "htmlUrl": "https://github.com/ahmed-hassan19",
       "firstSeenFollowingAt": "2026-11-06T19:28:35.775Z",
       "firstSeenNonReciprocalAt": "2026-11-06T19:28:35.775Z",
-      "daysWaiting": 45.22,
-      "ignored": false
-    },
-    {
-      "login": "mickadesign",
-      "htmlUrl": "https://github.com/mickadesign",
-      "firstSeenFollowingAt": "2026-11-06T19:28:35.775Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T19:28:35.775Z",
-      "daysWaiting": 45.22,
-      "ignored": false
-    },
-    {
-      "login": "pragnyack7-byte",
-      "htmlUrl": "https://github.com/pragnyack7-byte",
-      "firstSeenFollowingAt": "2026-11-06T19:28:35.775Z",
-      "firstSeenNonReciprocalAt": "2026-11-06T19:28:35.775Z",
-      "daysWaiting": 45.22,
+      "daysWaiting": 45.78,
       "ignored": false
     },
     {
@@ -1442,7 +1226,7 @@
       "htmlUrl": "https://github.com/abhisheknaiidu",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1450,7 +1234,7 @@
       "htmlUrl": "https://github.com/aicodeking",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1458,7 +1242,7 @@
       "htmlUrl": "https://github.com/CakeDev4k",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1466,7 +1250,7 @@
       "htmlUrl": "https://github.com/clash-verge-rev",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1474,7 +1258,7 @@
       "htmlUrl": "https://github.com/duylinh13",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1482,7 +1266,7 @@
       "htmlUrl": "https://github.com/HypoX64",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1490,7 +1274,7 @@
       "htmlUrl": "https://github.com/malsatin",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1498,7 +1282,7 @@
       "htmlUrl": "https://github.com/morluto",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1506,15 +1290,7 @@
       "htmlUrl": "https://github.com/Sor3nt",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
-      "ignored": false
-    },
-    {
-      "login": "t3dotgg",
-      "htmlUrl": "https://github.com/t3dotgg",
-      "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1522,7 +1298,7 @@
       "htmlUrl": "https://github.com/unclebob",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1530,7 +1306,7 @@
       "htmlUrl": "https://github.com/uxillary",
       "firstSeenFollowingAt": "2026-11-09T06:45:25.449Z",
       "firstSeenNonReciprocalAt": "2026-11-09T06:45:25.449Z",
-      "daysWaiting": 42.75,
+      "daysWaiting": 43.31,
       "ignored": false
     },
     {
@@ -1538,15 +1314,7 @@
       "htmlUrl": "https://github.com/B2Kumar03",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "dongxuyang1985",
-      "htmlUrl": "https://github.com/dongxuyang1985",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1554,7 +1322,7 @@
       "htmlUrl": "https://github.com/GitDaksh",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1562,7 +1330,7 @@
       "htmlUrl": "https://github.com/julirmatos",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1570,7 +1338,7 @@
       "htmlUrl": "https://github.com/khr7585",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1578,7 +1346,7 @@
       "htmlUrl": "https://github.com/LeKovr",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1586,15 +1354,7 @@
       "htmlUrl": "https://github.com/magicmarie",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "Mujju-palaan",
-      "htmlUrl": "https://github.com/Mujju-palaan",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1602,7 +1362,7 @@
       "htmlUrl": "https://github.com/paulagmborges",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1610,23 +1370,7 @@
       "htmlUrl": "https://github.com/shashanksb17",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "shihabuddin-dev",
-      "htmlUrl": "https://github.com/shihabuddin-dev",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
-      "ignored": false
-    },
-    {
-      "login": "vinnix",
-      "htmlUrl": "https://github.com/vinnix",
-      "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
-      "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1634,7 +1378,7 @@
       "htmlUrl": "https://github.com/wind39",
       "firstSeenFollowingAt": "2026-11-09T22:27:27.589Z",
       "firstSeenNonReciprocalAt": "2026-11-09T22:27:27.589Z",
-      "daysWaiting": 42.1,
+      "daysWaiting": 42.66,
       "ignored": false
     },
     {
@@ -1642,7 +1386,7 @@
       "htmlUrl": "https://github.com/aardappel",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1650,7 +1394,7 @@
       "htmlUrl": "https://github.com/bradley-ray",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1658,23 +1402,7 @@
       "htmlUrl": "https://github.com/fenghora",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "Fyphen1223",
-      "htmlUrl": "https://github.com/Fyphen1223",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "LiuMY13",
-      "htmlUrl": "https://github.com/LiuMY13",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1682,7 +1410,7 @@
       "htmlUrl": "https://github.com/MauricioDevJS",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1690,7 +1418,7 @@
       "htmlUrl": "https://github.com/ra7eemi",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1698,15 +1426,7 @@
       "htmlUrl": "https://github.com/Ray-BaToDs",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "Silundan",
-      "htmlUrl": "https://github.com/Silundan",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1714,15 +1434,7 @@
       "htmlUrl": "https://github.com/StudioBaby",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
-      "ignored": false
-    },
-    {
-      "login": "SurajSingh5863",
-      "htmlUrl": "https://github.com/SurajSingh5863",
-      "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
-      "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1730,7 +1442,7 @@
       "htmlUrl": "https://github.com/victorchrollo14",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1738,7 +1450,7 @@
       "htmlUrl": "https://github.com/youcefgheffari3",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1746,7 +1458,7 @@
       "htmlUrl": "https://github.com/zhouyizhuo",
       "firstSeenFollowingAt": "2026-11-12T07:19:23.239Z",
       "firstSeenNonReciprocalAt": "2026-11-12T07:19:23.239Z",
-      "daysWaiting": 39.73,
+      "daysWaiting": 40.29,
       "ignored": false
     },
     {
@@ -1754,7 +1466,7 @@
       "htmlUrl": "https://github.com/alyssonlopes",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1762,7 +1474,7 @@
       "htmlUrl": "https://github.com/amobiz",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1770,7 +1482,7 @@
       "htmlUrl": "https://github.com/anilthummar",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1778,7 +1490,7 @@
       "htmlUrl": "https://github.com/aWhalefall",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1786,7 +1498,7 @@
       "htmlUrl": "https://github.com/benjrada",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1794,7 +1506,7 @@
       "htmlUrl": "https://github.com/brgenius",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1802,7 +1514,7 @@
       "htmlUrl": "https://github.com/CryptoCoder50",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1810,7 +1522,7 @@
       "htmlUrl": "https://github.com/Dimon94",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1818,7 +1530,7 @@
       "htmlUrl": "https://github.com/djdougan",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1826,7 +1538,7 @@
       "htmlUrl": "https://github.com/elyulka",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1834,15 +1546,7 @@
       "htmlUrl": "https://github.com/FubinEric",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "hsuehic",
-      "htmlUrl": "https://github.com/hsuehic",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1850,7 +1554,7 @@
       "htmlUrl": "https://github.com/HudsonShi",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1858,7 +1562,7 @@
       "htmlUrl": "https://github.com/hyber520",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1866,7 +1570,7 @@
       "htmlUrl": "https://github.com/John-Boyd",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1874,7 +1578,7 @@
       "htmlUrl": "https://github.com/kaafivikrant",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1882,7 +1586,7 @@
       "htmlUrl": "https://github.com/kingjulian456",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1890,7 +1594,7 @@
       "htmlUrl": "https://github.com/lddgithub",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1898,23 +1602,7 @@
       "htmlUrl": "https://github.com/Micseb",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "mmiaa2086",
-      "htmlUrl": "https://github.com/mmiaa2086",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "nchaikalis",
-      "htmlUrl": "https://github.com/nchaikalis",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1922,15 +1610,7 @@
       "htmlUrl": "https://github.com/nikos-moysiadis",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
-      "ignored": false
-    },
-    {
-      "login": "OwnWorld",
-      "htmlUrl": "https://github.com/OwnWorld",
-      "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
-      "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1938,7 +1618,7 @@
       "htmlUrl": "https://github.com/Potsane",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1946,7 +1626,7 @@
       "htmlUrl": "https://github.com/renanpolisciuc",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1954,7 +1634,7 @@
       "htmlUrl": "https://github.com/rutul24591",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1962,7 +1642,7 @@
       "htmlUrl": "https://github.com/SherryBirkin",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1970,7 +1650,7 @@
       "htmlUrl": "https://github.com/SummerTimes",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1978,7 +1658,7 @@
       "htmlUrl": "https://github.com/surya-teja-99",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1986,7 +1666,7 @@
       "htmlUrl": "https://github.com/syntacticNaCl",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -1994,7 +1674,7 @@
       "htmlUrl": "https://github.com/umaim",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -2002,7 +1682,7 @@
       "htmlUrl": "https://github.com/vadymshymko",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -2010,7 +1690,7 @@
       "htmlUrl": "https://github.com/wawura",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -2018,7 +1698,7 @@
       "htmlUrl": "https://github.com/zhenyuanzhou",
       "firstSeenFollowingAt": "2026-11-14T18:12:31.007Z",
       "firstSeenNonReciprocalAt": "2026-11-14T18:12:31.007Z",
-      "daysWaiting": 37.27,
+      "daysWaiting": 37.83,
       "ignored": false
     },
     {
@@ -2026,7 +1706,7 @@
       "htmlUrl": "https://github.com/davepacheco",
       "firstSeenFollowingAt": "2026-11-18T07:37:56.361Z",
       "firstSeenNonReciprocalAt": "2026-11-18T07:37:56.361Z",
-      "daysWaiting": 33.71,
+      "daysWaiting": 34.28,
       "ignored": false
     },
     {
@@ -2034,7 +1714,7 @@
       "htmlUrl": "https://github.com/dekobon",
       "firstSeenFollowingAt": "2026-11-18T07:37:56.361Z",
       "firstSeenNonReciprocalAt": "2026-11-18T07:37:56.361Z",
-      "daysWaiting": 33.71,
+      "daysWaiting": 34.28,
       "ignored": false
     },
     {
@@ -2042,7 +1722,7 @@
       "htmlUrl": "https://github.com/GlitchAwakened",
       "firstSeenFollowingAt": "2026-11-18T07:37:56.361Z",
       "firstSeenNonReciprocalAt": "2026-11-18T07:37:56.361Z",
-      "daysWaiting": 33.71,
+      "daysWaiting": 34.28,
       "ignored": false
     },
     {
@@ -2050,7 +1730,7 @@
       "htmlUrl": "https://github.com/ahmedarif193",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2058,7 +1738,7 @@
       "htmlUrl": "https://github.com/AmineKhaldi",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2066,7 +1746,7 @@
       "htmlUrl": "https://github.com/crised",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2074,7 +1754,7 @@
       "htmlUrl": "https://github.com/EricKohl",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2082,7 +1762,7 @@
       "htmlUrl": "https://github.com/GeorgeSaussy",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2090,7 +1770,7 @@
       "htmlUrl": "https://github.com/HBelusca",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2098,7 +1778,7 @@
       "htmlUrl": "https://github.com/MariaVimer",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2106,7 +1786,7 @@
       "htmlUrl": "https://github.com/mattjj",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2114,7 +1794,7 @@
       "htmlUrl": "https://github.com/Oldcircle",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2122,7 +1802,7 @@
       "htmlUrl": "https://github.com/thomasbuilds",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2130,7 +1810,7 @@
       "htmlUrl": "https://github.com/tkreuzer",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2138,7 +1818,7 @@
       "htmlUrl": "https://github.com/xanderhutch",
       "firstSeenFollowingAt": "2026-11-21T19:23:23.778Z",
       "firstSeenNonReciprocalAt": "2026-11-21T19:23:23.778Z",
-      "daysWaiting": 30.22,
+      "daysWaiting": 30.79,
       "ignored": false
     },
     {
@@ -2146,7 +1826,7 @@
       "htmlUrl": "https://github.com/a1studmuffin",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2154,7 +1834,7 @@
       "htmlUrl": "https://github.com/Andrik45719",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2162,7 +1842,7 @@
       "htmlUrl": "https://github.com/avenoxai",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2170,7 +1850,7 @@
       "htmlUrl": "https://github.com/dalvan03",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2178,7 +1858,7 @@
       "htmlUrl": "https://github.com/LauraGPT",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2186,7 +1866,7 @@
       "htmlUrl": "https://github.com/make-all",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2194,7 +1874,7 @@
       "htmlUrl": "https://github.com/mullvad",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2202,7 +1882,7 @@
       "htmlUrl": "https://github.com/sandreialexandru",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2210,7 +1890,7 @@
       "htmlUrl": "https://github.com/WiltonSF",
       "firstSeenFollowingAt": "2026-11-25T21:46:37.662Z",
       "firstSeenNonReciprocalAt": "2026-11-25T21:46:37.662Z",
-      "daysWaiting": 26.12,
+      "daysWaiting": 26.69,
       "ignored": false
     },
     {
@@ -2218,7 +1898,7 @@
       "htmlUrl": "https://github.com/kkting2",
       "firstSeenFollowingAt": "2026-10-28T22:39:34.147Z",
       "firstSeenNonReciprocalAt": "2026-12-02T02:51:28.365Z",
-      "daysWaiting": 19.91,
+      "daysWaiting": 20.47,
       "ignored": false
     },
     {
@@ -2226,7 +1906,7 @@
       "htmlUrl": "https://github.com/dovvnloading",
       "firstSeenFollowingAt": "2026-07-14T14:15:39.140Z",
       "firstSeenNonReciprocalAt": "2026-12-10T03:13:55.024Z",
-      "daysWaiting": 11.9,
+      "daysWaiting": 12.46,
       "ignored": false
     },
     {
@@ -2234,7 +1914,7 @@
       "htmlUrl": "https://github.com/Malaybhai11",
       "firstSeenFollowingAt": "2026-09-18T16:29:17.378Z",
       "firstSeenNonReciprocalAt": "2026-12-13T04:35:27.037Z",
-      "daysWaiting": 8.84,
+      "daysWaiting": 9.4,
       "ignored": false
     },
     {
@@ -2242,7 +1922,7 @@
       "htmlUrl": "https://github.com/alqsdeuss",
       "firstSeenFollowingAt": "2026-10-27T22:20:01.792Z",
       "firstSeenNonReciprocalAt": "2026-12-17T22:12:02.857Z",
-      "daysWaiting": 4.11,
+      "daysWaiting": 4.67,
       "ignored": false
     },
     {
@@ -2250,7 +1930,7 @@
       "htmlUrl": "https://github.com/HenryTheHorrid",
       "firstSeenFollowingAt": "2026-12-18T12:56:05.961Z",
       "firstSeenNonReciprocalAt": "2026-12-18T12:56:05.961Z",
-      "daysWaiting": 3.49,
+      "daysWaiting": 4.05,
       "ignored": false
     }
   ],
@@ -2664,11 +2344,6 @@
       "login": "bloodbxnny",
       "htmlUrl": "https://github.com/bloodbxnny",
       "githubId": 232474829
-    },
-    {
-      "login": "bloodysuit",
-      "htmlUrl": "https://github.com/bloodysuit",
-      "githubId": 318287354
     },
     {
       "login": "bmxv",
@@ -4066,6 +3741,11 @@
       "githubId": 158440611
     },
     {
+      "login": "social-1",
+      "htmlUrl": "https://github.com/social-1",
+      "githubId": 318287354
+    },
+    {
       "login": "SoheilGtex",
       "htmlUrl": "https://github.com/SoheilGtex",
       "githubId": 95968394
@@ -4444,8 +4124,8 @@
       "firstSeenMutualAt": "2026-11-02T21:44:39.120Z",
       "lastContributionAt": "2026-12-04T06:55:34Z",
       "lastContributionType": "PullRequestEvent",
-      "daysSinceLastContribution": 17.74,
-      "daysInFriendsList": 49.12
+      "daysSinceLastContribution": 18.31,
+      "daysInFriendsList": 49.69
     },
     {
       "login": "SandeepAi369",
@@ -4454,8 +4134,8 @@
       "firstSeenMutualAt": "2026-11-09T06:45:25.449Z",
       "lastContributionAt": "2026-12-04T03:19:55Z",
       "lastContributionType": "IssuesEvent",
-      "daysSinceLastContribution": 17.89,
-      "daysInFriendsList": 42.75
+      "daysSinceLastContribution": 18.45,
+      "daysInFriendsList": 43.31
     },
     {
       "login": "aleksei-khvostov",
@@ -4464,8 +4144,8 @@
       "firstSeenMutualAt": "2026-06-24T01:15:08.071Z",
       "lastContributionAt": "2026-12-04T02:02:18Z",
       "lastContributionType": "IssueCommentEvent",
-      "daysSinceLastContribution": 17.95,
-      "daysInFriendsList": 180.98
+      "daysSinceLastContribution": 18.51,
+      "daysInFriendsList": 181.54
     },
     {
       "login": "FabianIMV",
@@ -4474,8 +4154,8 @@
       "firstSeenMutualAt": "2026-07-07T15:17:39.367Z",
       "lastContributionAt": "2026-12-03T22:13:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.1,
-      "daysInFriendsList": 167.39
+      "daysSinceLastContribution": 18.67,
+      "daysInFriendsList": 167.96
     },
     {
       "login": "sts19813",
@@ -4484,8 +4164,8 @@
       "firstSeenMutualAt": "2026-07-10T19:53:48.564Z",
       "lastContributionAt": "2026-12-03T21:13:36Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.15,
-      "daysInFriendsList": 164.2
+      "daysSinceLastContribution": 18.71,
+      "daysInFriendsList": 164.76
     },
     {
       "login": "standardgalactic",
@@ -4494,8 +4174,8 @@
       "firstSeenMutualAt": "2026-08-23T02:01:15.857Z",
       "lastContributionAt": "2026-12-03T21:02:42Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.15,
-      "daysInFriendsList": 120.95
+      "daysSinceLastContribution": 18.72,
+      "daysInFriendsList": 121.51
     },
     {
       "login": "jaydumisuni",
@@ -4504,8 +4184,8 @@
       "firstSeenMutualAt": "2026-07-11T08:15:28.053Z",
       "lastContributionAt": "2026-12-03T20:08:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.19,
-      "daysInFriendsList": 163.69
+      "daysSinceLastContribution": 18.75,
+      "daysInFriendsList": 164.25
     },
     {
       "login": "ResearchForumOnline",
@@ -4514,8 +4194,8 @@
       "firstSeenMutualAt": "2026-10-26T22:43:24.916Z",
       "lastContributionAt": "2026-12-03T19:20:52Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.22,
-      "daysInFriendsList": 56.08
+      "daysSinceLastContribution": 18.79,
+      "daysInFriendsList": 56.65
     },
     {
       "login": "md-abu-kayser",
@@ -4524,8 +4204,8 @@
       "firstSeenMutualAt": "2026-09-02T16:38:38.695Z",
       "lastContributionAt": "2026-12-03T18:57:26Z",
       "lastContributionType": "PullRequestReviewEvent",
-      "daysSinceLastContribution": 18.24,
-      "daysInFriendsList": 110.34
+      "daysSinceLastContribution": 18.8,
+      "daysInFriendsList": 110.9
     },
     {
       "login": "amazing-soft-dev",
@@ -4534,8 +4214,8 @@
       "firstSeenMutualAt": "2026-08-17T07:18:12.670Z",
       "lastContributionAt": "2026-12-03T18:09:05Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.27,
-      "daysInFriendsList": 126.73
+      "daysSinceLastContribution": 18.84,
+      "daysInFriendsList": 127.29
     },
     {
       "login": "aiqualitylab",
@@ -4544,8 +4224,8 @@
       "firstSeenMutualAt": "2026-05-28T13:37:46.981Z",
       "lastContributionAt": "2026-12-03T16:53:42Z",
       "lastContributionType": "PullRequestReviewEvent",
-      "daysSinceLastContribution": 18.33,
-      "daysInFriendsList": 207.46
+      "daysSinceLastContribution": 18.89,
+      "daysInFriendsList": 208.03
     },
     {
       "login": "updatingmyhim",
@@ -4554,8 +4234,8 @@
       "firstSeenMutualAt": "2026-10-31T05:52:20.807Z",
       "lastContributionAt": "2026-12-03T13:04:07Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.49,
-      "daysInFriendsList": 51.79
+      "daysSinceLastContribution": 19.05,
+      "daysInFriendsList": 52.35
     },
     {
       "login": "bahattinyunus",
@@ -4564,8 +4244,8 @@
       "firstSeenMutualAt": "2026-10-13T14:18:53.229Z",
       "lastContributionAt": "2026-12-03T12:53:38Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.49,
-      "daysInFriendsList": 69.43
+      "daysSinceLastContribution": 19.06,
+      "daysInFriendsList": 70
     },
     {
       "login": "onyx766",
@@ -4574,8 +4254,8 @@
       "firstSeenMutualAt": "2026-06-28T12:47:30.701Z",
       "lastContributionAt": "2026-12-03T12:50:52Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.5,
-      "daysInFriendsList": 176.5
+      "daysSinceLastContribution": 19.06,
+      "daysInFriendsList": 177.06
     },
     {
       "login": "fatemeh231",
@@ -4584,8 +4264,8 @@
       "firstSeenMutualAt": "2026-08-23T07:03:56.197Z",
       "lastContributionAt": "2026-12-03T11:12:55Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.56,
-      "daysInFriendsList": 120.74
+      "daysSinceLastContribution": 19.13,
+      "daysInFriendsList": 121.3
     },
     {
       "login": "himmetcanumutlu",
@@ -4594,8 +4274,8 @@
       "firstSeenMutualAt": "2026-10-28T13:04:46.044Z",
       "lastContributionAt": "2026-12-03T08:52:53Z",
       "lastContributionType": "IssueCommentEvent",
-      "daysSinceLastContribution": 18.66,
-      "daysInFriendsList": 54.49
+      "daysSinceLastContribution": 19.22,
+      "daysInFriendsList": 55.05
     },
     {
       "login": "PattooDev",
@@ -4604,8 +4284,8 @@
       "firstSeenMutualAt": "2026-08-25T18:59:48.873Z",
       "lastContributionAt": "2026-12-03T07:34:43Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.72,
-      "daysInFriendsList": 118.24
+      "daysSinceLastContribution": 19.28,
+      "daysInFriendsList": 118.8
     },
     {
       "login": "dineshsinghdhami",
@@ -4614,8 +4294,8 @@
       "firstSeenMutualAt": "2026-09-12T04:41:18.428Z",
       "lastContributionAt": "2026-12-03T04:53:37Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.83,
-      "daysInFriendsList": 100.84
+      "daysSinceLastContribution": 19.39,
+      "daysInFriendsList": 101.4
     },
     {
       "login": "nookery",
@@ -4624,8 +4304,8 @@
       "firstSeenMutualAt": "2026-05-29T13:29:50.896Z",
       "lastContributionAt": "2026-12-03T02:25:46Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 18.93,
-      "daysInFriendsList": 206.47
+      "daysSinceLastContribution": 19.49,
+      "daysInFriendsList": 207.03
     },
     {
       "login": "GomuGomuNo01",
@@ -4634,8 +4314,8 @@
       "firstSeenMutualAt": "2026-10-28T22:39:34.147Z",
       "lastContributionAt": "2026-12-02T23:49:02Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.04,
-      "daysInFriendsList": 54.09
+      "daysSinceLastContribution": 19.6,
+      "daysInFriendsList": 54.65
     },
     {
       "login": "NazmusSayad",
@@ -4644,8 +4324,8 @@
       "firstSeenMutualAt": "2026-08-21T01:59:25.173Z",
       "lastContributionAt": "2026-12-02T22:48:10Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.08,
-      "daysInFriendsList": 122.95
+      "daysSinceLastContribution": 19.64,
+      "daysInFriendsList": 123.51
     },
     {
       "login": "ErgenosSW",
@@ -4654,8 +4334,8 @@
       "firstSeenMutualAt": "2026-10-24T16:01:36.561Z",
       "lastContributionAt": "2026-12-02T21:07:50Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 19.15,
-      "daysInFriendsList": 58.36
+      "daysSinceLastContribution": 19.71,
+      "daysInFriendsList": 58.93
     },
     {
       "login": "ayyub-humeid",
@@ -4664,8 +4344,8 @@
       "firstSeenMutualAt": "2026-05-29T01:21:40.069Z",
       "lastContributionAt": "2026-12-02T20:16:21Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.19,
-      "daysInFriendsList": 206.97
+      "daysSinceLastContribution": 19.75,
+      "daysInFriendsList": 207.54
     },
     {
       "login": "VladimirNagibin",
@@ -4674,8 +4354,8 @@
       "firstSeenMutualAt": "2026-05-29T13:29:50.896Z",
       "lastContributionAt": "2026-12-02T19:13:35Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.23,
-      "daysInFriendsList": 206.47
+      "daysSinceLastContribution": 19.79,
+      "daysInFriendsList": 207.03
     },
     {
       "login": "JawherKl",
@@ -4684,8 +4364,8 @@
       "firstSeenMutualAt": "2026-06-27T01:17:50.920Z",
       "lastContributionAt": "2026-12-02T17:46:37Z",
       "lastContributionType": "PullRequestEvent",
-      "daysSinceLastContribution": 19.29,
-      "daysInFriendsList": 177.98
+      "daysSinceLastContribution": 19.85,
+      "daysInFriendsList": 178.54
     },
     {
       "login": "Nahid-mahmud555",
@@ -4694,8 +4374,8 @@
       "firstSeenMutualAt": "2026-07-14T19:45:41.617Z",
       "lastContributionAt": "2026-12-02T16:10:51Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.36,
-      "daysInFriendsList": 160.21
+      "daysSinceLastContribution": 19.92,
+      "daysInFriendsList": 160.77
     },
     {
       "login": "mdtaha-dev",
@@ -4704,8 +4384,8 @@
       "firstSeenMutualAt": "2026-05-27T19:06:05.542Z",
       "lastContributionAt": "2026-12-02T15:53:01Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.37,
-      "daysInFriendsList": 208.23
+      "daysSinceLastContribution": 19.93,
+      "daysInFriendsList": 208.8
     },
     {
       "login": "joshu1024",
@@ -4714,8 +4394,8 @@
       "firstSeenMutualAt": "2026-09-09T11:30:18.006Z",
       "lastContributionAt": "2026-12-02T15:42:32Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.38,
-      "daysInFriendsList": 103.55
+      "daysSinceLastContribution": 19.94,
+      "daysInFriendsList": 104.11
     },
     {
       "login": "RikuShimoida",
@@ -4724,8 +4404,8 @@
       "firstSeenMutualAt": "2026-07-11T08:15:28.053Z",
       "lastContributionAt": "2026-12-02T15:35:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.38,
-      "daysInFriendsList": 163.69
+      "daysSinceLastContribution": 19.94,
+      "daysInFriendsList": 164.25
     },
     {
       "login": "negativexq",
@@ -4734,8 +4414,8 @@
       "firstSeenMutualAt": "2026-09-09T11:30:18.006Z",
       "lastContributionAt": "2026-12-02T15:01:12Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.4,
-      "daysInFriendsList": 103.55
+      "daysSinceLastContribution": 19.97,
+      "daysInFriendsList": 104.11
     },
     {
       "login": "mhhridoy7907",
@@ -4744,8 +4424,8 @@
       "firstSeenMutualAt": "2026-08-20T19:02:31.398Z",
       "lastContributionAt": "2026-12-02T14:10:45Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 19.44,
-      "daysInFriendsList": 123.24
+      "daysSinceLastContribution": 20,
+      "daysInFriendsList": 123.8
     },
     {
       "login": "Interchouette",
@@ -4754,8 +4434,8 @@
       "firstSeenMutualAt": "2026-09-19T15:55:33.761Z",
       "lastContributionAt": "2026-12-02T13:36:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.46,
-      "daysInFriendsList": 93.37
+      "daysSinceLastContribution": 20.03,
+      "daysInFriendsList": 93.93
     },
     {
       "login": "dhsohn",
@@ -4764,8 +4444,8 @@
       "firstSeenMutualAt": "2026-07-09T15:36:17.211Z",
       "lastContributionAt": "2026-12-02T12:41:21Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.5,
-      "daysInFriendsList": 165.38
+      "daysSinceLastContribution": 20.06,
+      "daysInFriendsList": 165.94
     },
     {
       "login": "KianEbtekari0",
@@ -4774,8 +4454,8 @@
       "firstSeenMutualAt": "2026-08-20T19:02:31.398Z",
       "lastContributionAt": "2026-12-02T12:20:46Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.52,
-      "daysInFriendsList": 123.24
+      "daysSinceLastContribution": 20.08,
+      "daysInFriendsList": 123.8
     },
     {
       "login": "Giorgi014",
@@ -4784,8 +4464,8 @@
       "firstSeenMutualAt": "2026-08-19T01:54:34.248Z",
       "lastContributionAt": "2026-12-02T11:55:42Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 19.53,
-      "daysInFriendsList": 124.95
+      "daysSinceLastContribution": 20.1,
+      "daysInFriendsList": 125.51
     },
     {
       "login": "menabil",
@@ -4794,8 +4474,8 @@
       "firstSeenMutualAt": "2026-11-09T06:45:25.449Z",
       "lastContributionAt": "2026-12-02T11:45:59Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.54,
-      "daysInFriendsList": 42.75
+      "daysSinceLastContribution": 20.1,
+      "daysInFriendsList": 43.31
     },
     {
       "login": "Brook07",
@@ -4804,8 +4484,8 @@
       "firstSeenMutualAt": "2026-08-12T07:54:33.620Z",
       "lastContributionAt": "2026-12-02T10:28:48Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.59,
-      "daysInFriendsList": 131.7
+      "daysSinceLastContribution": 20.16,
+      "daysInFriendsList": 132.26
     },
     {
       "login": "mesbaulrafi",
@@ -4814,8 +4494,8 @@
       "firstSeenMutualAt": "2026-08-15T01:51:49.305Z",
       "lastContributionAt": "2026-12-02T09:37:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.63,
-      "daysInFriendsList": 128.95
+      "daysSinceLastContribution": 20.19,
+      "daysInFriendsList": 129.52
     },
     {
       "login": "Sarverott",
@@ -4824,8 +4504,8 @@
       "firstSeenMutualAt": "2026-08-23T18:50:06.427Z",
       "lastContributionAt": "2026-12-02T08:49:13Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.66,
-      "daysInFriendsList": 120.25
+      "daysSinceLastContribution": 20.23,
+      "daysInFriendsList": 120.81
     },
     {
       "login": "Artem-Kornilov-pro",
@@ -4834,8 +4514,8 @@
       "firstSeenMutualAt": "2026-07-11T13:56:44.622Z",
       "lastContributionAt": "2026-12-02T07:08:03Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.73,
-      "daysInFriendsList": 163.45
+      "daysSinceLastContribution": 20.3,
+      "daysInFriendsList": 164.01
     },
     {
       "login": "Ali-hey-0",
@@ -4844,8 +4524,8 @@
       "firstSeenMutualAt": "2026-07-24T08:44:29.971Z",
       "lastContributionAt": "2026-12-02T04:42:04Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 19.83,
-      "daysInFriendsList": 150.67
+      "daysSinceLastContribution": 20.4,
+      "daysInFriendsList": 151.23
     },
     {
       "login": "chiissuu",
@@ -4854,8 +4534,8 @@
       "firstSeenMutualAt": "2026-07-07T20:16:49.064Z",
       "lastContributionAt": "2026-12-02T01:29:41Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 19.97,
-      "daysInFriendsList": 167.19
+      "daysSinceLastContribution": 20.53,
+      "daysInFriendsList": 167.75
     },
     {
       "login": "Ege-Deniz",
@@ -4864,8 +4544,8 @@
       "firstSeenMutualAt": "2026-07-23T03:47:55.400Z",
       "lastContributionAt": "2026-12-02T00:43:26Z",
       "lastContributionType": "PullRequestEvent",
-      "daysSinceLastContribution": 20,
-      "daysInFriendsList": 151.87
+      "daysSinceLastContribution": 20.56,
+      "daysInFriendsList": 152.44
     },
     {
       "login": "waltereidi",
@@ -4874,8 +4554,8 @@
       "firstSeenMutualAt": "2026-09-08T16:41:48.091Z",
       "lastContributionAt": "2026-12-01T23:22:53Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.06,
-      "daysInFriendsList": 104.34
+      "daysSinceLastContribution": 20.62,
+      "daysInFriendsList": 104.9
     },
     {
       "login": "ryo-arima",
@@ -4884,8 +4564,8 @@
       "firstSeenMutualAt": "2026-07-10T19:53:48.564Z",
       "lastContributionAt": "2026-12-01T23:20:50Z",
       "lastContributionType": "IssueCommentEvent",
-      "daysSinceLastContribution": 20.06,
-      "daysInFriendsList": 164.2
+      "daysSinceLastContribution": 20.62,
+      "daysInFriendsList": 164.76
     },
     {
       "login": "Valentina-2608",
@@ -4894,8 +4574,8 @@
       "firstSeenMutualAt": "2026-07-19T03:58:20.537Z",
       "lastContributionAt": "2026-12-01T20:57:04Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.16,
-      "daysInFriendsList": 155.87
+      "daysSinceLastContribution": 20.72,
+      "daysInFriendsList": 156.43
     },
     {
       "login": "Szabolcs888",
@@ -4904,8 +4584,8 @@
       "firstSeenMutualAt": "2026-05-30T12:44:47.364Z",
       "lastContributionAt": "2026-12-01T19:28:29Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.22,
-      "daysInFriendsList": 205.5
+      "daysSinceLastContribution": 20.78,
+      "daysInFriendsList": 206.06
     },
     {
       "login": "theantiz",
@@ -4914,8 +4594,8 @@
       "firstSeenMutualAt": "2026-09-16T21:22:31.124Z",
       "lastContributionAt": "2026-12-01T19:28:06Z",
       "lastContributionType": "IssueCommentEvent",
-      "daysSinceLastContribution": 20.22,
-      "daysInFriendsList": 96.14
+      "daysSinceLastContribution": 20.78,
+      "daysInFriendsList": 96.7
     },
     {
       "login": "reyes200205",
@@ -4924,8 +4604,8 @@
       "firstSeenMutualAt": "2026-09-09T20:58:56.751Z",
       "lastContributionAt": "2026-12-01T19:19:49Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.23,
-      "daysInFriendsList": 103.16
+      "daysSinceLastContribution": 20.79,
+      "daysInFriendsList": 103.72
     },
     {
       "login": "Vikas9892",
@@ -4934,8 +4614,8 @@
       "firstSeenMutualAt": "2026-08-22T18:50:50.697Z",
       "lastContributionAt": "2026-12-01T18:07:20Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.28,
-      "daysInFriendsList": 121.25
+      "daysSinceLastContribution": 20.84,
+      "daysInFriendsList": 121.81
     },
     {
       "login": "vasco-branco06",
@@ -4944,8 +4624,8 @@
       "firstSeenMutualAt": "2026-09-15T17:04:29.231Z",
       "lastContributionAt": "2026-12-01T17:21:25Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 20.31,
-      "daysInFriendsList": 97.32
+      "daysSinceLastContribution": 20.87,
+      "daysInFriendsList": 97.88
     },
     {
       "login": "buzz8year",
@@ -4954,8 +4634,8 @@
       "firstSeenMutualAt": "2026-05-28T19:12:57.037Z",
       "lastContributionAt": "2026-12-01T16:51:37Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 20.33,
-      "daysInFriendsList": 207.23
+      "daysSinceLastContribution": 20.89,
+      "daysInFriendsList": 207.79
     },
     {
       "login": "rafa-houssam",
@@ -4964,8 +4644,8 @@
       "firstSeenMutualAt": "2026-07-09T15:36:17.211Z",
       "lastContributionAt": "2026-12-01T15:59:58Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.36,
-      "daysInFriendsList": 165.38
+      "daysSinceLastContribution": 20.93,
+      "daysInFriendsList": 165.94
     },
     {
       "login": "sabbir-noyon",
@@ -4974,8 +4654,8 @@
       "firstSeenMutualAt": "2026-06-12T01:28:54.194Z",
       "lastContributionAt": "2026-12-01T14:55:17Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.41,
-      "daysInFriendsList": 192.97
+      "daysSinceLastContribution": 20.97,
+      "daysInFriendsList": 193.53
     },
     {
       "login": "hacrex",
@@ -4984,8 +4664,8 @@
       "firstSeenMutualAt": "2026-05-28T07:41:37.109Z",
       "lastContributionAt": "2026-12-01T13:08:37Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.48,
-      "daysInFriendsList": 207.71
+      "daysSinceLastContribution": 21.05,
+      "daysInFriendsList": 208.27
     },
     {
       "login": "yosrikhiari",
@@ -4994,8 +4674,8 @@
       "firstSeenMutualAt": "2026-07-10T09:54:01.123Z",
       "lastContributionAt": "2026-12-01T12:25:43Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 20.51,
-      "daysInFriendsList": 164.62
+      "daysSinceLastContribution": 21.08,
+      "daysInFriendsList": 165.18
     },
     {
       "login": "SammySN-car",
@@ -5004,8 +4684,8 @@
       "firstSeenMutualAt": "2026-10-29T13:11:23.341Z",
       "lastContributionAt": "2026-12-01T07:32:35Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.72,
-      "daysInFriendsList": 53.48
+      "daysSinceLastContribution": 21.28,
+      "daysInFriendsList": 54.04
     },
     {
       "login": "AutopsiedGore",
@@ -5014,8 +4694,8 @@
       "firstSeenMutualAt": "2026-06-02T19:32:19.713Z",
       "lastContributionAt": "2026-12-01T07:03:04Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.74,
-      "daysInFriendsList": 202.22
+      "daysSinceLastContribution": 21.3,
+      "daysInFriendsList": 202.78
     },
     {
       "login": "ifandika",
@@ -5024,8 +4704,8 @@
       "firstSeenMutualAt": "2026-05-28T13:37:46.981Z",
       "lastContributionAt": "2026-12-01T05:02:30Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 20.82,
-      "daysInFriendsList": 207.46
+      "daysSinceLastContribution": 21.38,
+      "daysInFriendsList": 208.03
     },
     {
       "login": "ChaosHour",
@@ -5034,8 +4714,8 @@
       "firstSeenMutualAt": "2026-09-16T04:54:56.052Z",
       "lastContributionAt": "2026-12-01T03:52:56Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 20.87,
-      "daysInFriendsList": 96.83
+      "daysSinceLastContribution": 21.43,
+      "daysInFriendsList": 97.39
     },
     {
       "login": "ARIJSAYEED",
@@ -5044,8 +4724,8 @@
       "firstSeenMutualAt": "2026-07-24T19:48:52.980Z",
       "lastContributionAt": "2026-11-30T18:48:15Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.25,
-      "daysInFriendsList": 150.21
+      "daysSinceLastContribution": 21.81,
+      "daysInFriendsList": 150.77
     },
     {
       "login": "AtefeAsadi",
@@ -5054,8 +4734,8 @@
       "firstSeenMutualAt": "2026-08-13T13:50:50.878Z",
       "lastContributionAt": "2026-11-30T15:23:33Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.39,
-      "daysInFriendsList": 130.45
+      "daysSinceLastContribution": 21.95,
+      "daysInFriendsList": 131.02
     },
     {
       "login": "Sega757",
@@ -5064,8 +4744,8 @@
       "firstSeenMutualAt": "2026-10-27T22:20:01.792Z",
       "lastContributionAt": "2026-11-30T13:38:35Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.46,
-      "daysInFriendsList": 55.1
+      "daysSinceLastContribution": 22.03,
+      "daysInFriendsList": 55.66
     },
     {
       "login": "xcontcom",
@@ -5074,8 +4754,8 @@
       "firstSeenMutualAt": "2026-08-11T13:44:58.119Z",
       "lastContributionAt": "2026-11-30T12:13:59Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.52,
-      "daysInFriendsList": 132.46
+      "daysSinceLastContribution": 22.08,
+      "daysInFriendsList": 133.02
     },
     {
       "login": "kissy24",
@@ -5084,8 +4764,8 @@
       "firstSeenMutualAt": "2026-09-23T17:09:01.235Z",
       "lastContributionAt": "2026-11-30T11:46:55Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 21.54,
-      "daysInFriendsList": 89.32
+      "daysSinceLastContribution": 22.1,
+      "daysInFriendsList": 89.88
     },
     {
       "login": "efeozanakay",
@@ -5094,8 +4774,8 @@
       "firstSeenMutualAt": "2026-09-13T11:58:43.550Z",
       "lastContributionAt": "2026-11-30T11:38:48Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.55,
-      "daysInFriendsList": 99.53
+      "daysSinceLastContribution": 22.11,
+      "daysInFriendsList": 100.09
     },
     {
       "login": "mortolian",
@@ -5104,8 +4784,8 @@
       "firstSeenMutualAt": "2026-09-16T04:54:56.052Z",
       "lastContributionAt": "2026-11-30T10:47:20Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.58,
-      "daysInFriendsList": 96.83
+      "daysSinceLastContribution": 22.14,
+      "daysInFriendsList": 97.39
     },
     {
       "login": "supercodeartisan",
@@ -5114,8 +4794,8 @@
       "firstSeenMutualAt": "2026-08-29T07:08:30.833Z",
       "lastContributionAt": "2026-11-30T04:00:47Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.86,
-      "daysInFriendsList": 114.73
+      "daysSinceLastContribution": 22.43,
+      "daysInFriendsList": 115.3
     },
     {
       "login": "BikramGole",
@@ -5124,8 +4804,8 @@
       "firstSeenMutualAt": "2026-08-12T07:54:33.620Z",
       "lastContributionAt": "2026-11-30T03:20:03Z",
       "lastContributionType": "IssuesEvent",
-      "daysSinceLastContribution": 21.89,
-      "daysInFriendsList": 131.7
+      "daysSinceLastContribution": 22.45,
+      "daysInFriendsList": 132.26
     },
     {
       "login": "seankamugasa",
@@ -5134,8 +4814,8 @@
       "firstSeenMutualAt": "2026-07-26T03:58:34.695Z",
       "lastContributionAt": "2026-11-30T02:08:16Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.94,
-      "daysInFriendsList": 148.87
+      "daysSinceLastContribution": 22.5,
+      "daysInFriendsList": 149.43
     },
     {
       "login": "shiyi25928988",
@@ -5144,8 +4824,8 @@
       "firstSeenMutualAt": "2026-09-14T12:56:37.610Z",
       "lastContributionAt": "2026-11-30T02:02:09Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 21.95,
-      "daysInFriendsList": 98.49
+      "daysSinceLastContribution": 22.51,
+      "daysInFriendsList": 99.05
     },
     {
       "login": "RobsHs",
@@ -5154,8 +4834,8 @@
       "firstSeenMutualAt": "2026-09-05T15:18:08.486Z",
       "lastContributionAt": "2026-11-29T14:11:18Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 22.44,
-      "daysInFriendsList": 107.39
+      "daysSinceLastContribution": 23,
+      "daysInFriendsList": 107.96
     },
     {
       "login": "Nai64",
@@ -5164,8 +4844,8 @@
       "firstSeenMutualAt": "2026-12-13T04:35:27.037Z",
       "lastContributionAt": "2026-11-29T13:37:51Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 22.46,
-      "daysInFriendsList": 8.84
+      "daysSinceLastContribution": 23.03,
+      "daysInFriendsList": 9.4
     },
     {
       "login": "nawsintabassum",
@@ -5174,8 +4854,8 @@
       "firstSeenMutualAt": "2026-09-24T17:16:17.690Z",
       "lastContributionAt": "2026-11-29T13:13:38Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 22.48,
-      "daysInFriendsList": 88.31
+      "daysSinceLastContribution": 23.04,
+      "daysInFriendsList": 88.87
     },
     {
       "login": "alina-korn",
@@ -5184,8 +4864,8 @@
       "firstSeenMutualAt": "2026-11-09T22:27:27.589Z",
       "lastContributionAt": "2026-11-29T12:11:29Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 22.52,
-      "daysInFriendsList": 42.1
+      "daysSinceLastContribution": 23.09,
+      "daysInFriendsList": 42.66
     },
     {
       "login": "seehiong",
@@ -5194,8 +4874,8 @@
       "firstSeenMutualAt": "2026-08-18T01:52:38.203Z",
       "lastContributionAt": "2026-11-29T11:33:17Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 22.55,
-      "daysInFriendsList": 125.95
+      "daysSinceLastContribution": 23.11,
+      "daysInFriendsList": 126.52
     },
     {
       "login": "amin-sheikhy-dev",
@@ -5204,8 +4884,8 @@
       "firstSeenMutualAt": "2026-10-29T13:11:23.341Z",
       "lastContributionAt": "2026-11-29T07:09:34Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 22.73,
-      "daysInFriendsList": 53.48
+      "daysSinceLastContribution": 23.3,
+      "daysInFriendsList": 54.04
     },
     {
       "login": "engripaye",
@@ -5214,8 +4894,8 @@
       "firstSeenMutualAt": "2026-08-17T18:59:51.793Z",
       "lastContributionAt": "2026-11-29T00:33:51Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.01,
-      "daysInFriendsList": 126.24
+      "daysSinceLastContribution": 23.57,
+      "daysInFriendsList": 126.8
     },
     {
       "login": "COD434",
@@ -5224,8 +4904,8 @@
       "firstSeenMutualAt": "2026-05-27T19:06:05.542Z",
       "lastContributionAt": "2026-11-28T18:55:23Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.24,
-      "daysInFriendsList": 208.23
+      "daysSinceLastContribution": 23.81,
+      "daysInFriendsList": 208.8
     },
     {
       "login": "Prem759-0",
@@ -5234,8 +4914,8 @@
       "firstSeenMutualAt": "2026-06-11T08:01:34.727Z",
       "lastContributionAt": "2026-11-28T18:55:16Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.24,
-      "daysInFriendsList": 193.7
+      "daysSinceLastContribution": 23.81,
+      "daysInFriendsList": 194.26
     },
     {
       "login": "claboran",
@@ -5244,8 +4924,8 @@
       "firstSeenMutualAt": "2026-09-25T11:56:31.205Z",
       "lastContributionAt": "2026-11-28T17:33:53Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.3,
-      "daysInFriendsList": 87.53
+      "daysSinceLastContribution": 23.86,
+      "daysInFriendsList": 88.1
     },
     {
       "login": "vitor1914",
@@ -5254,8 +4934,8 @@
       "firstSeenMutualAt": "2026-11-09T06:45:25.449Z",
       "lastContributionAt": "2026-11-28T15:50:12Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 23.37,
-      "daysInFriendsList": 42.75
+      "daysSinceLastContribution": 23.93,
+      "daysInFriendsList": 43.31
     },
     {
       "login": "marcuz-apl",
@@ -5264,8 +4944,8 @@
       "firstSeenMutualAt": "2026-09-13T11:58:43.550Z",
       "lastContributionAt": "2026-11-28T14:51:31Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.41,
-      "daysInFriendsList": 99.53
+      "daysSinceLastContribution": 23.97,
+      "daysInFriendsList": 100.09
     },
     {
       "login": "larpishere",
@@ -5274,8 +4954,8 @@
       "firstSeenMutualAt": "2026-10-27T22:20:01.792Z",
       "lastContributionAt": "2026-11-28T07:02:33Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.74,
-      "daysInFriendsList": 55.1
+      "daysSinceLastContribution": 24.3,
+      "daysInFriendsList": 55.66
     },
     {
       "login": "jasonepage",
@@ -5284,8 +4964,8 @@
       "firstSeenMutualAt": "2026-07-22T03:50:02.385Z",
       "lastContributionAt": "2026-11-28T04:07:59Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 23.86,
-      "daysInFriendsList": 152.87
+      "daysSinceLastContribution": 24.42,
+      "daysInFriendsList": 153.43
     },
     {
       "login": "junaidahmeddev",
@@ -5294,8 +4974,8 @@
       "firstSeenMutualAt": "2026-07-05T04:32:21.798Z",
       "lastContributionAt": "2026-11-27T22:23:23Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 24.1,
-      "daysInFriendsList": 169.84
+      "daysSinceLastContribution": 24.66,
+      "daysInFriendsList": 170.4
     },
     {
       "login": "cummesp",
@@ -5304,8 +4984,8 @@
       "firstSeenMutualAt": "2026-08-27T22:18:46.020Z",
       "lastContributionAt": "2026-11-27T17:54:52Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 24.28,
-      "daysInFriendsList": 116.1
+      "daysSinceLastContribution": 24.85,
+      "daysInFriendsList": 116.66
     },
     {
       "login": "engrshuvodas",
@@ -5314,8 +4994,8 @@
       "firstSeenMutualAt": "2026-08-17T13:08:35.601Z",
       "lastContributionAt": "2026-11-27T15:41:59Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 24.38,
-      "daysInFriendsList": 126.48
+      "daysSinceLastContribution": 24.94,
+      "daysInFriendsList": 127.05
     },
     {
       "login": "mianohh",
@@ -5324,8 +5004,8 @@
       "firstSeenMutualAt": "2026-10-24T16:01:36.561Z",
       "lastContributionAt": "2026-11-27T09:44:09Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 24.63,
-      "daysInFriendsList": 58.36
+      "daysSinceLastContribution": 25.19,
+      "daysInFriendsList": 58.93
     },
     {
       "login": "Resonaa",
@@ -5334,8 +5014,8 @@
       "firstSeenMutualAt": "2026-07-07T04:18:12.010Z",
       "lastContributionAt": "2026-11-26T23:57:13Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 25.03,
-      "daysInFriendsList": 167.85
+      "daysSinceLastContribution": 25.6,
+      "daysInFriendsList": 168.41
     },
     {
       "login": "ZenyaDAR",
@@ -5344,8 +5024,8 @@
       "firstSeenMutualAt": "2026-08-11T19:27:47.041Z",
       "lastContributionAt": "2026-11-26T22:14:06Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 25.1,
-      "daysInFriendsList": 132.22
+      "daysSinceLastContribution": 25.67,
+      "daysInFriendsList": 132.78
     },
     {
       "login": "fannysaez",
@@ -5354,8 +5034,8 @@
       "firstSeenMutualAt": "2026-07-22T19:46:26.944Z",
       "lastContributionAt": "2026-11-26T17:47:09Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 25.29,
-      "daysInFriendsList": 152.21
+      "daysSinceLastContribution": 25.85,
+      "daysInFriendsList": 152.77
     },
     {
       "login": "b-bcoder",
@@ -5364,8 +5044,8 @@
       "firstSeenMutualAt": "2026-09-15T04:59:28.827Z",
       "lastContributionAt": "2026-11-26T16:27:29Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 25.35,
-      "daysInFriendsList": 97.82
+      "daysSinceLastContribution": 25.91,
+      "daysInFriendsList": 98.39
     },
     {
       "login": "Adewunmi-Joshua",
@@ -5374,8 +5054,8 @@
       "firstSeenMutualAt": "2026-06-03T01:31:31.045Z",
       "lastContributionAt": "2026-11-26T12:44:30Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 25.5,
-      "daysInFriendsList": 201.97
+      "daysSinceLastContribution": 26.06,
+      "daysInFriendsList": 202.53
     },
     {
       "login": "mwakidenis",
@@ -5384,8 +5064,8 @@
       "firstSeenMutualAt": "2026-09-18T16:29:17.378Z",
       "lastContributionAt": "2026-11-26T04:25:00Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 25.85,
-      "daysInFriendsList": 94.34
+      "daysSinceLastContribution": 26.41,
+      "daysInFriendsList": 94.91
     },
     {
       "login": "zahra-azizi-dev",
@@ -5394,8 +5074,8 @@
       "firstSeenMutualAt": "2026-07-14T03:38:14.007Z",
       "lastContributionAt": "2026-11-25T20:36:37Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 26.17,
-      "daysInFriendsList": 160.88
+      "daysSinceLastContribution": 26.73,
+      "daysInFriendsList": 161.44
     },
     {
       "login": "anajulialeite",
@@ -5404,8 +5084,8 @@
       "firstSeenMutualAt": "2026-05-28T07:41:37.109Z",
       "lastContributionAt": "2026-11-25T15:10:48Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 26.4,
-      "daysInFriendsList": 207.71
+      "daysSinceLastContribution": 26.96,
+      "daysInFriendsList": 208.27
     },
     {
       "login": "ermi9",
@@ -5414,8 +5094,8 @@
       "firstSeenMutualAt": "2026-05-29T19:12:13.167Z",
       "lastContributionAt": "2026-11-25T13:52:29Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 26.45,
-      "daysInFriendsList": 206.23
+      "daysSinceLastContribution": 27.02,
+      "daysInFriendsList": 206.79
     },
     {
       "login": "FARINATTAR",
@@ -5424,8 +5104,8 @@
       "firstSeenMutualAt": "2026-09-10T11:26:56.120Z",
       "lastContributionAt": "2026-11-25T05:36:32Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 26.8,
-      "daysInFriendsList": 102.55
+      "daysSinceLastContribution": 27.36,
+      "daysInFriendsList": 103.12
     },
     {
       "login": "erturkeryavuz",
@@ -5434,8 +5114,8 @@
       "firstSeenMutualAt": "2026-10-30T22:26:18.716Z",
       "lastContributionAt": "2026-11-24T18:26:21Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 27.26,
-      "daysInFriendsList": 52.1
+      "daysSinceLastContribution": 27.83,
+      "daysInFriendsList": 52.66
     },
     {
       "login": "MahdiKordian",
@@ -5444,8 +5124,8 @@
       "firstSeenMutualAt": "2026-09-11T04:47:00.068Z",
       "lastContributionAt": "2026-11-24T18:09:41Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 27.27,
-      "daysInFriendsList": 101.83
+      "daysSinceLastContribution": 27.84,
+      "daysInFriendsList": 102.39
     },
     {
       "login": "sabbirbinmohiuddin",
@@ -5454,8 +5134,8 @@
       "firstSeenMutualAt": "2026-08-08T07:17:29.829Z",
       "lastContributionAt": "2026-11-24T17:29:40Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 27.3,
-      "daysInFriendsList": 135.73
+      "daysSinceLastContribution": 27.86,
+      "daysInFriendsList": 136.29
     },
     {
       "login": "TyMill",
@@ -5464,8 +5144,8 @@
       "firstSeenMutualAt": "2026-07-08T14:42:01.360Z",
       "lastContributionAt": "2026-11-24T09:58:06Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 27.62,
-      "daysInFriendsList": 166.42
+      "daysSinceLastContribution": 28.18,
+      "daysInFriendsList": 166.98
     },
     {
       "login": "th3-br41n",
@@ -5474,8 +5154,8 @@
       "firstSeenMutualAt": "2026-08-25T01:54:30.158Z",
       "lastContributionAt": "2026-11-23T21:40:31Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 28.13,
-      "daysInFriendsList": 118.95
+      "daysSinceLastContribution": 28.69,
+      "daysInFriendsList": 119.51
     },
     {
       "login": "dastoikov",
@@ -5484,8 +5164,8 @@
       "firstSeenMutualAt": "2026-05-29T07:39:35.710Z",
       "lastContributionAt": "2026-11-22T18:49:32Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 29.25,
-      "daysInFriendsList": 206.71
+      "daysSinceLastContribution": 29.81,
+      "daysInFriendsList": 207.27
     },
     {
       "login": "ohmygodduh",
@@ -5494,8 +5174,8 @@
       "firstSeenMutualAt": "2026-06-27T01:17:50.920Z",
       "lastContributionAt": "2026-11-22T15:47:47Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 29.37,
-      "daysInFriendsList": 177.98
+      "daysSinceLastContribution": 29.94,
+      "daysInFriendsList": 178.54
     },
     {
       "login": "pinapel-dev123",
@@ -5504,8 +5184,8 @@
       "firstSeenMutualAt": "2026-05-23T01:15:08.295Z",
       "lastContributionAt": "2026-11-22T01:12:25Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 29.98,
-      "daysInFriendsList": 212.98
+      "daysSinceLastContribution": 30.54,
+      "daysInFriendsList": 213.54
     },
     {
       "login": "codwithyc",
@@ -5514,8 +5194,8 @@
       "firstSeenMutualAt": "2026-05-28T07:41:37.109Z",
       "lastContributionAt": "2026-11-21T10:50:57Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 30.58,
-      "daysInFriendsList": 207.71
+      "daysSinceLastContribution": 31.14,
+      "daysInFriendsList": 208.27
     },
     {
       "login": "tdealer01-crypto",
@@ -5524,8 +5204,8 @@
       "firstSeenMutualAt": "2026-07-07T04:18:12.010Z",
       "lastContributionAt": "2026-11-20T20:06:12Z",
       "lastContributionType": "PullRequestEvent",
-      "daysSinceLastContribution": 31.19,
-      "daysInFriendsList": 167.85
+      "daysSinceLastContribution": 31.76,
+      "daysInFriendsList": 168.41
     },
     {
       "login": "123paynow",
@@ -5534,8 +5214,8 @@
       "firstSeenMutualAt": "2026-07-26T08:40:28.199Z",
       "lastContributionAt": "2026-11-20T16:26:07Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 31.35,
-      "daysInFriendsList": 148.67
+      "daysSinceLastContribution": 31.91,
+      "daysInFriendsList": 149.23
     },
     {
       "login": "adamasnegro",
@@ -5544,8 +5224,8 @@
       "firstSeenMutualAt": "2026-06-09T19:03:09.934Z",
       "lastContributionAt": "2026-11-20T13:31:20Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 31.47,
-      "daysInFriendsList": 195.24
+      "daysSinceLastContribution": 32.03,
+      "daysInFriendsList": 195.8
     },
     {
       "login": "devx1113",
@@ -5554,8 +5234,8 @@
       "firstSeenMutualAt": "2026-09-15T21:25:46.278Z",
       "lastContributionAt": "2026-11-20T13:16:05Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 31.48,
-      "daysInFriendsList": 97.14
+      "daysSinceLastContribution": 32.04,
+      "daysInFriendsList": 97.7
     },
     {
       "login": "SharaIsabell",
@@ -5564,8 +5244,8 @@
       "firstSeenMutualAt": "2026-10-24T16:01:36.561Z",
       "lastContributionAt": "2026-11-19T17:17:36Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 32.31,
-      "daysInFriendsList": 58.36
+      "daysSinceLastContribution": 32.87,
+      "daysInFriendsList": 58.93
     },
     {
       "login": "arielshakaramiro",
@@ -5574,8 +5254,8 @@
       "firstSeenMutualAt": "2026-09-14T21:52:49.776Z",
       "lastContributionAt": "2026-11-19T09:06:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 32.65,
-      "daysInFriendsList": 98.12
+      "daysSinceLastContribution": 33.21,
+      "daysInFriendsList": 98.68
     },
     {
       "login": "zulaldogu",
@@ -5584,8 +5264,8 @@
       "firstSeenMutualAt": "2026-07-10T15:04:09.748Z",
       "lastContributionAt": "2026-11-18T18:28:36Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 33.26,
-      "daysInFriendsList": 164.4
+      "daysSinceLastContribution": 33.82,
+      "daysInFriendsList": 164.97
     },
     {
       "login": "potemkin666",
@@ -5594,8 +5274,8 @@
       "firstSeenMutualAt": "2026-11-09T06:45:25.449Z",
       "lastContributionAt": "2026-11-18T12:47:19Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 33.5,
-      "daysInFriendsList": 42.75
+      "daysSinceLastContribution": 34.06,
+      "daysInFriendsList": 43.31
     },
     {
       "login": "TOPDEV99999",
@@ -5604,8 +5284,8 @@
       "firstSeenMutualAt": "2026-08-11T19:27:47.041Z",
       "lastContributionAt": "2026-11-17T19:55:04Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 34.2,
-      "daysInFriendsList": 132.22
+      "daysSinceLastContribution": 34.76,
+      "daysInFriendsList": 132.78
     },
     {
       "login": "ToyLess78",
@@ -5614,8 +5294,8 @@
       "firstSeenMutualAt": "2026-08-12T13:50:24.921Z",
       "lastContributionAt": "2026-11-17T14:30:41Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 34.43,
-      "daysInFriendsList": 131.45
+      "daysSinceLastContribution": 34.99,
+      "daysInFriendsList": 132.02
     },
     {
       "login": "danadrianmirea",
@@ -5624,8 +5304,8 @@
       "firstSeenMutualAt": "2026-09-01T21:05:45.946Z",
       "lastContributionAt": "2026-11-17T00:16:45Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 35.02,
-      "daysInFriendsList": 111.15
+      "daysSinceLastContribution": 35.58,
+      "daysInFriendsList": 111.71
     },
     {
       "login": "Willian-Thdr",
@@ -5634,8 +5314,8 @@
       "firstSeenMutualAt": "2026-07-09T15:36:17.211Z",
       "lastContributionAt": "2026-11-16T22:06:44Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 35.11,
-      "daysInFriendsList": 165.38
+      "daysSinceLastContribution": 35.67,
+      "daysInFriendsList": 165.94
     },
     {
       "login": "Alexandra2888",
@@ -5644,8 +5324,8 @@
       "firstSeenMutualAt": "2026-08-19T18:55:25.779Z",
       "lastContributionAt": "2026-11-15T14:41:56Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 36.42,
-      "daysInFriendsList": 124.24
+      "daysSinceLastContribution": 36.98,
+      "daysInFriendsList": 124.81
     },
     {
       "login": "ridhorezkyanwar",
@@ -5654,8 +5334,8 @@
       "firstSeenMutualAt": "2026-09-17T04:57:47.226Z",
       "lastContributionAt": "2026-11-15T08:34:30Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 36.67,
-      "daysInFriendsList": 95.82
+      "daysSinceLastContribution": 37.24,
+      "daysInFriendsList": 96.39
     },
     {
       "login": "m-bwela",
@@ -5664,8 +5344,8 @@
       "firstSeenMutualAt": "2026-05-28T13:37:46.981Z",
       "lastContributionAt": "2026-11-14T22:17:47Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 37.1,
-      "daysInFriendsList": 207.46
+      "daysSinceLastContribution": 37.66,
+      "daysInFriendsList": 208.03
     },
     {
       "login": "cozmobaut-hub",
@@ -5674,8 +5354,8 @@
       "firstSeenMutualAt": "2026-09-19T04:42:36.992Z",
       "lastContributionAt": "2026-11-14T07:43:54Z",
       "lastContributionType": "PullRequestEvent",
-      "daysSinceLastContribution": 37.71,
-      "daysInFriendsList": 93.83
+      "daysSinceLastContribution": 38.27,
+      "daysInFriendsList": 94.4
     },
     {
       "login": "wonkyungup",
@@ -5684,8 +5364,8 @@
       "firstSeenMutualAt": "2026-05-28T13:37:46.981Z",
       "lastContributionAt": "2026-11-13T13:50:47Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 38.45,
-      "daysInFriendsList": 207.46
+      "daysSinceLastContribution": 39.02,
+      "daysInFriendsList": 208.03
     },
     {
       "login": "H4ckB4s3",
@@ -5694,8 +5374,8 @@
       "firstSeenMutualAt": "2026-06-01T01:29:19.413Z",
       "lastContributionAt": "2026-11-13T10:31:18Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 38.59,
-      "daysInFriendsList": 203.97
+      "daysSinceLastContribution": 39.16,
+      "daysInFriendsList": 204.53
     },
     {
       "login": "bytemir",
@@ -5704,8 +5384,8 @@
       "firstSeenMutualAt": "2026-05-30T18:41:48.802Z",
       "lastContributionAt": "2026-11-12T18:22:53Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 39.26,
-      "daysInFriendsList": 205.25
+      "daysSinceLastContribution": 39.83,
+      "daysInFriendsList": 205.81
     },
     {
       "login": "Ngetich-86",
@@ -5714,8 +5394,8 @@
       "firstSeenMutualAt": "2026-10-24T16:01:36.561Z",
       "lastContributionAt": "2026-11-12T12:25:24Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 39.51,
-      "daysInFriendsList": 58.36
+      "daysSinceLastContribution": 40.08,
+      "daysInFriendsList": 58.93
     },
     {
       "login": "UserD40",
@@ -5724,8 +5404,8 @@
       "firstSeenMutualAt": "2026-05-31T18:43:51.873Z",
       "lastContributionAt": "2026-11-10T17:01:02Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 41.32,
-      "daysInFriendsList": 204.25
+      "daysSinceLastContribution": 41.88,
+      "daysInFriendsList": 204.81
     },
     {
       "login": "ratwolfzero",
@@ -5734,8 +5414,8 @@
       "firstSeenMutualAt": "2026-09-19T04:42:36.992Z",
       "lastContributionAt": "2026-11-10T06:24:03Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 41.76,
-      "daysInFriendsList": 93.83
+      "daysSinceLastContribution": 42.33,
+      "daysInFriendsList": 94.4
     },
     {
       "login": "sphereto",
@@ -5744,8 +5424,8 @@
       "firstSeenMutualAt": "2026-11-09T06:45:25.449Z",
       "lastContributionAt": "2026-11-09T23:46:58Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 42.04,
-      "daysInFriendsList": 42.75
+      "daysSinceLastContribution": 42.6,
+      "daysInFriendsList": 43.31
     },
     {
       "login": "tahaelfitouri",
@@ -5754,8 +5434,8 @@
       "firstSeenMutualAt": "2026-09-22T05:05:03.172Z",
       "lastContributionAt": "2026-11-09T12:14:01Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 42.52,
-      "daysInFriendsList": 90.82
+      "daysSinceLastContribution": 43.08,
+      "daysInFriendsList": 91.38
     },
     {
       "login": "minatofullstack-ops",
@@ -5764,8 +5444,8 @@
       "firstSeenMutualAt": "2026-08-26T20:06:45.304Z",
       "lastContributionAt": "2026-11-08T21:33:09Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 43.13,
-      "daysInFriendsList": 117.19
+      "daysSinceLastContribution": 43.7,
+      "daysInFriendsList": 117.76
     },
     {
       "login": "canyousendme30k",
@@ -5774,8 +5454,8 @@
       "firstSeenMutualAt": "2026-11-09T06:45:25.449Z",
       "lastContributionAt": "2026-11-08T14:21:32Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 43.43,
-      "daysInFriendsList": 42.75
+      "daysSinceLastContribution": 44,
+      "daysInFriendsList": 43.31
     },
     {
       "login": "Jhoel777ar",
@@ -5784,8 +5464,8 @@
       "firstSeenMutualAt": "2026-11-03T19:31:51.794Z",
       "lastContributionAt": "2026-11-06T22:35:47Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 45.09,
-      "daysInFriendsList": 48.22
+      "daysSinceLastContribution": 45.65,
+      "daysInFriendsList": 48.78
     },
     {
       "login": "TomoeGozen82",
@@ -5794,8 +5474,8 @@
       "firstSeenMutualAt": "2026-08-17T13:08:35.601Z",
       "lastContributionAt": "2026-11-06T13:33:21Z",
       "lastContributionType": "PushEvent",
-      "daysSinceLastContribution": 45.47,
-      "daysInFriendsList": 126.48
+      "daysSinceLastContribution": 46.03,
+      "daysInFriendsList": 127.05
     },
     {
       "login": "MuthoniGathiithi",
@@ -5804,8 +5484,8 @@
       "firstSeenMutualAt": "2026-05-31T01:25:56.610Z",
       "lastContributionAt": "2026-11-03T09:02:24Z",
       "lastContributionType": "CreateEvent",
-      "daysSinceLastContribution": 48.65,
-      "daysInFriendsList": 204.97
+      "daysSinceLastContribution": 49.22,
+      "daysInFriendsList": 205.53
     },
     {
       "login": "0pedrohalmeida0",
@@ -5815,7 +5495,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65
+      "daysInFriendsList": 171.22
     },
     {
       "login": "0xAnamul",
@@ -5825,7 +5505,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 131.45
+      "daysInFriendsList": 132.02
     },
     {
       "login": "45288",
@@ -5835,7 +5515,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 36.24
+      "daysInFriendsList": 36.81
     },
     {
       "login": "abc3dz",
@@ -5845,7 +5525,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 123.73
+      "daysInFriendsList": 124.3
     },
     {
       "login": "abolfazlgoodam-art",
@@ -5855,7 +5535,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 60.53
+      "daysInFriendsList": 61.09
     },
     {
       "login": "adityabokde2007",
@@ -5865,7 +5545,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65
+      "daysInFriendsList": 171.22
     },
     {
       "login": "AdityaGandhi25",
@@ -5875,7 +5555,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 164.4
+      "daysInFriendsList": 164.97
     },
     {
       "login": "ahmedabbas52233-a11y",
@@ -5885,7 +5565,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 166.87
+      "daysInFriendsList": 167.44
     },
     {
       "login": "ahnshy",
@@ -5895,7 +5575,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 72.5
+      "daysInFriendsList": 73.07
     },
     {
       "login": "aibers",
@@ -5905,7 +5585,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.95
+      "daysInFriendsList": 126.52
     },
     {
       "login": "aiwithmahtab",
@@ -5915,7 +5595,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 110.34
+      "daysInFriendsList": 110.9
     },
     {
       "login": "alexwoods711",
@@ -5925,7 +5605,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 158.88
+      "daysInFriendsList": 159.44
     },
     {
       "login": "Ali-Vahedifar",
@@ -5935,7 +5615,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 56.48
+      "daysInFriendsList": 57.04
     },
     {
       "login": "allyeagle",
@@ -5945,7 +5625,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46
+      "daysInFriendsList": 208.03
     },
     {
       "login": "anamika-ms",
@@ -5955,7 +5635,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 163.45
+      "daysInFriendsList": 164.01
     },
     {
       "login": "andresfercos-cyber",
@@ -5965,7 +5645,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 123.24
+      "daysInFriendsList": 123.8
     },
     {
       "login": "anna-nova98",
@@ -5975,7 +5655,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 165.19
+      "daysInFriendsList": 165.76
     },
     {
       "login": "ANSEVA11",
@@ -5985,7 +5665,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 204.25
+      "daysInFriendsList": 204.81
     },
     {
       "login": "antonio-gaskin",
@@ -5995,7 +5675,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 139.65
+      "daysInFriendsList": 140.21
     },
     {
       "login": "Aobakwe25",
@@ -6005,7 +5685,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.24
+      "daysInFriendsList": 195.8
     },
     {
       "login": "AppleBurst",
@@ -6015,7 +5695,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 179.24
+      "daysInFriendsList": 179.8
     },
     {
       "login": "b-user208",
@@ -6025,7 +5705,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.72
+      "daysInFriendsList": 196.28
     },
     {
       "login": "bencyriac01",
@@ -6035,7 +5715,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 120.95
+      "daysInFriendsList": 121.51
     },
     {
       "login": "ByteBunny777",
@@ -6045,7 +5725,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65
+      "daysInFriendsList": 171.22
     },
     {
       "login": "C0RET",
@@ -6055,7 +5735,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 193.7
+      "daysInFriendsList": 194.26
     },
     {
       "login": "c1felode",
@@ -6065,7 +5745,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 177.5
+      "daysInFriendsList": 178.06
     },
     {
       "login": "captain-tobby",
@@ -6075,7 +5755,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 130.45
+      "daysInFriendsList": 131.02
     },
     {
       "login": "cemdrk",
@@ -6085,7 +5765,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 122.48
+      "daysInFriendsList": 123.04
     },
     {
       "login": "Chamrah",
@@ -6095,7 +5775,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12
+      "daysInFriendsList": 98.68
     },
     {
       "login": "christosantono",
@@ -6105,7 +5785,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 164.4
+      "daysInFriendsList": 164.97
     },
     {
       "login": "chronos-auto",
@@ -6115,7 +5795,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 152.21
+      "daysInFriendsList": 152.77
     },
     {
       "login": "ClaerDev",
@@ -6125,7 +5805,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.46
+      "daysInFriendsList": 133.02
     },
     {
       "login": "coldisefi",
@@ -6135,7 +5815,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 35.75
+      "daysInFriendsList": 36.32
     },
     {
       "login": "CONSTELLATED-NIGHT",
@@ -6145,7 +5825,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12
+      "daysInFriendsList": 98.68
     },
     {
       "login": "COUNTRY-HUMANS",
@@ -6155,7 +5835,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 120.95
+      "daysInFriendsList": 121.51
     },
     {
       "login": "Danncode10",
@@ -6165,7 +5845,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 25.68
+      "daysInFriendsList": 26.24
     },
     {
       "login": "dantroline-sys",
@@ -6175,7 +5855,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 117.48
+      "daysInFriendsList": 118.04
     },
     {
       "login": "dbunt1tled",
@@ -6185,7 +5865,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 163.45
+      "daysInFriendsList": 164.01
     },
     {
       "login": "devops2626",
@@ -6195,7 +5875,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 49.12
+      "daysInFriendsList": 49.69
     },
     {
       "login": "diegok29",
@@ -6205,7 +5885,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 38.74
+      "daysInFriendsList": 39.31
     },
     {
       "login": "dimkagithub",
@@ -6215,7 +5895,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 208.46
+      "daysInFriendsList": 209.03
     },
     {
       "login": "dolcette",
@@ -6225,7 +5905,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 188.97
+      "daysInFriendsList": 189.53
     },
     {
       "login": "eggchann",
@@ -6235,7 +5915,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 206.47
+      "daysInFriendsList": 207.03
     },
     {
       "login": "Egoping",
@@ -6245,7 +5925,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 168.57
+      "daysInFriendsList": 169.13
     },
     {
       "login": "Ella-horizon",
@@ -6255,7 +5935,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.46
+      "daysInFriendsList": 133.02
     },
     {
       "login": "espiradesombra",
@@ -6265,7 +5945,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65
+      "daysInFriendsList": 171.22
     },
     {
       "login": "faisal9010",
@@ -6275,7 +5955,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 126.95
+      "daysInFriendsList": 127.51
     },
     {
       "login": "farhadesmaeili",
@@ -6285,7 +5965,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 58.36
+      "daysInFriendsList": 58.93
     },
     {
       "login": "geritafrot",
@@ -6295,7 +5975,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.23
+      "daysInFriendsList": 207.79
     },
     {
       "login": "giaquy2000and4",
@@ -6305,7 +5985,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.48
+      "daysInFriendsList": 126.04
     },
     {
       "login": "godfreyonyinkwa",
@@ -6315,7 +5995,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.48
+      "daysInFriendsList": 126.04
     },
     {
       "login": "Gopisaroja",
@@ -6325,7 +6005,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12
+      "daysInFriendsList": 98.68
     },
     {
       "login": "GravetoGeek",
@@ -6335,7 +6015,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 159.88
+      "daysInFriendsList": 160.44
     },
     {
       "login": "HaiDinh215",
@@ -6345,7 +6025,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 103.33
+      "daysInFriendsList": 103.9
     },
     {
       "login": "HealerCodeLabs",
@@ -6355,7 +6035,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 148.21
+      "daysInFriendsList": 148.78
     },
     {
       "login": "HeannaReis",
@@ -6365,7 +6045,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.24
+      "daysInFriendsList": 125.8
     },
     {
       "login": "hmd37",
@@ -6375,7 +6055,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 124.48
+      "daysInFriendsList": 125.04
     },
     {
       "login": "ismailtopalan",
@@ -6385,7 +6065,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 96.83
+      "daysInFriendsList": 97.39
     },
     {
       "login": "JaiKrish1005",
@@ -6395,7 +6075,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.22
+      "daysInFriendsList": 132.78
     },
     {
       "login": "jkdevcode",
@@ -6405,7 +6085,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 189.97
+      "daysInFriendsList": 190.53
     },
     {
       "login": "jkk75",
@@ -6415,7 +6095,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 149.88
+      "daysInFriendsList": 150.44
     },
     {
       "login": "josejairobaltazargallegos29-a11y",
@@ -6425,7 +6105,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 55.1
+      "daysInFriendsList": 55.66
     },
     {
       "login": "joshmaster2165",
@@ -6435,7 +6115,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 54.09
+      "daysInFriendsList": 54.65
     },
     {
       "login": "joshuaalbertt",
@@ -6445,7 +6125,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 150.87
+      "daysInFriendsList": 151.44
     },
     {
       "login": "jzmn-crft",
@@ -6455,7 +6135,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 163.22
+      "daysInFriendsList": 163.78
     },
     {
       "login": "kbetkowsky",
@@ -6465,7 +6145,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 123.48
+      "daysInFriendsList": 124.04
     },
     {
       "login": "KOKlCHIOMA",
@@ -6475,7 +6155,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 147.61
+      "daysInFriendsList": 148.17
     },
     {
       "login": "Kozmikfon",
@@ -6485,7 +6165,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 35.1
+      "daysInFriendsList": 35.67
     },
     {
       "login": "Lanceky",
@@ -6495,7 +6175,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 31.18
+      "daysInFriendsList": 31.74
     },
     {
       "login": "logika024",
@@ -6505,7 +6185,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.98
+      "daysInFriendsList": 208.54
     },
     {
       "login": "luckys-lnz",
@@ -6515,7 +6195,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 39.2
+      "daysInFriendsList": 39.76
     },
     {
       "login": "luquinhagamesoficial-cyber",
@@ -6525,7 +6205,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 167.19
+      "daysInFriendsList": 167.75
     },
     {
       "login": "Magic-Abracadabra",
@@ -6535,7 +6215,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 124.95
+      "daysInFriendsList": 125.51
     },
     {
       "login": "marcbperez",
@@ -6545,7 +6225,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46
+      "daysInFriendsList": 208.03
     },
     {
       "login": "matheusrf96",
@@ -6555,7 +6235,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 86.82
+      "daysInFriendsList": 87.38
     },
     {
       "login": "maxpicelli",
@@ -6565,7 +6245,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 47.76
+      "daysInFriendsList": 48.32
     },
     {
       "login": "Meghraj-6093",
@@ -6575,7 +6255,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 127.25
+      "daysInFriendsList": 127.81
     },
     {
       "login": "MetaGeoAI",
@@ -6585,7 +6265,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 171.63
+      "daysInFriendsList": 172.19
     },
     {
       "login": "Mikancat1045",
@@ -6595,7 +6275,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.72
+      "daysInFriendsList": 196.28
     },
     {
       "login": "milad-najafgholi-salimi",
@@ -6605,7 +6285,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.46
+      "daysInFriendsList": 133.02
     },
     {
       "login": "Muhammad-Daniyal-Imtiaz",
@@ -6615,7 +6295,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 203.97
+      "daysInFriendsList": 204.53
     },
     {
       "login": "N1TEB0I",
@@ -6625,7 +6305,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 168.37
+      "daysInFriendsList": 168.93
     },
     {
       "login": "opefelipepr",
@@ -6635,7 +6315,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 97.82
+      "daysInFriendsList": 98.39
     },
     {
       "login": "parrotxt2",
@@ -6645,7 +6325,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 79.54
+      "daysInFriendsList": 80.1
     },
     {
       "login": "patch-breaker",
@@ -6655,7 +6335,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 118.73
+      "daysInFriendsList": 119.29
     },
     {
       "login": "peanutsx50",
@@ -6665,7 +6345,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46
+      "daysInFriendsList": 208.03
     },
     {
       "login": "PhilipDev0519",
@@ -6675,7 +6355,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12
+      "daysInFriendsList": 98.68
     },
     {
       "login": "PotaGODDAMMNIT",
@@ -6685,7 +6365,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 186.97
+      "daysInFriendsList": 187.53
     },
     {
       "login": "promodhvkumar",
@@ -6695,7 +6375,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 92.16
+      "daysInFriendsList": 92.72
     },
     {
       "login": "Psyhusk",
@@ -6705,7 +6385,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.98
+      "daysInFriendsList": 196.54
     },
     {
       "login": "Rao-coder",
@@ -6715,7 +6395,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 57.54
+      "daysInFriendsList": 58.11
     },
     {
       "login": "Rhythem2005",
@@ -6725,7 +6405,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 103.16
+      "daysInFriendsList": 103.72
     },
     {
       "login": "RihanC",
@@ -6735,7 +6415,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 204.71
+      "daysInFriendsList": 205.28
     },
     {
       "login": "rikenpatel20",
@@ -6745,7 +6425,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 4.78
+      "daysInFriendsList": 5.34
     },
     {
       "login": "ryan-d-graham",
@@ -6755,7 +6435,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 198.25
+      "daysInFriendsList": 198.81
     },
     {
       "login": "Sanaalq",
@@ -6765,7 +6445,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 113.8
+      "daysInFriendsList": 114.36
     },
     {
       "login": "Schizophreniaenmei",
@@ -6775,7 +6455,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 204.97
+      "daysInFriendsList": 205.53
     },
     {
       "login": "Sean-Din",
@@ -6785,7 +6465,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 143.64
+      "daysInFriendsList": 144.21
     },
     {
       "login": "serdbay",
@@ -6795,7 +6475,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 147.86
+      "daysInFriendsList": 148.42
     },
     {
       "login": "serena-peschiaroli",
@@ -6805,7 +6485,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 171.42
+      "daysInFriendsList": 171.99
     },
     {
       "login": "Sesandi2003",
@@ -6815,7 +6495,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46
+      "daysInFriendsList": 208.03
     },
     {
       "login": "Shahjahan-byte",
@@ -6825,7 +6505,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 130.45
+      "daysInFriendsList": 131.02
     },
     {
       "login": "silentkernel-art",
@@ -6835,7 +6515,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 206.97
+      "daysInFriendsList": 207.54
     },
     {
       "login": "sinnerofgrace",
@@ -6845,7 +6525,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 171.42
+      "daysInFriendsList": 171.99
     },
     {
       "login": "SnowLeopard919",
@@ -6855,7 +6535,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 59.54
+      "daysInFriendsList": 60.1
     },
     {
       "login": "sohaum",
@@ -6865,7 +6545,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 155.45
+      "daysInFriendsList": 156.01
     },
     {
       "login": "starlarise",
@@ -6875,7 +6555,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 100.38
+      "daysInFriendsList": 100.94
     },
     {
       "login": "SUR3VBREC",
@@ -6885,7 +6565,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.98
+      "daysInFriendsList": 196.54
     },
     {
       "login": "systechelektro",
@@ -6895,7 +6575,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 42.75
+      "daysInFriendsList": 43.31
     },
     {
       "login": "taniyav982",
@@ -6905,7 +6585,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 55.1
+      "daysInFriendsList": 55.66
     },
     {
       "login": "teacuplin",
@@ -6915,7 +6595,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 122.48
+      "daysInFriendsList": 123.04
     },
     {
       "login": "tono10200204-tech",
@@ -6925,7 +6605,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 99.83
+      "daysInFriendsList": 100.39
     },
     {
       "login": "topshopifydev",
@@ -6935,7 +6615,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 167.39
+      "daysInFriendsList": 167.96
     },
     {
       "login": "totaldramas",
@@ -6945,7 +6625,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 154.86
+      "daysInFriendsList": 155.42
     },
     {
       "login": "VikiFeru678",
@@ -6955,7 +6635,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 202.7
+      "daysInFriendsList": 203.26
     },
     {
       "login": "wiradifit",
@@ -6965,7 +6645,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 120.25
+      "daysInFriendsList": 120.81
     },
     {
       "login": "Y-nexus330",
@@ -6975,7 +6655,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 157.44
+      "daysInFriendsList": 158.01
     },
     {
       "login": "YousefAwwad99",
@@ -6985,7 +6665,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 165.38
+      "daysInFriendsList": 165.94
     },
     {
       "login": "Zwin-ux",
@@ -6995,7 +6675,7 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 135.93
+      "daysInFriendsList": 136.49
     }
   ],
   "staleFriendCandidates": [
@@ -7007,8 +6687,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 208.46,
-      "inactiveDays": 208.46,
+      "daysInFriendsList": 209.03,
+      "inactiveDays": 209.03,
       "reason": "no_contribution_data"
     },
     {
@@ -7019,8 +6699,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.98,
-      "inactiveDays": 207.98,
+      "daysInFriendsList": 208.54,
+      "inactiveDays": 208.54,
       "reason": "no_contribution_data"
     },
     {
@@ -7031,8 +6711,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46,
-      "inactiveDays": 207.46,
+      "daysInFriendsList": 208.03,
+      "inactiveDays": 208.03,
       "reason": "no_contribution_data"
     },
     {
@@ -7043,8 +6723,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46,
-      "inactiveDays": 207.46,
+      "daysInFriendsList": 208.03,
+      "inactiveDays": 208.03,
       "reason": "no_contribution_data"
     },
     {
@@ -7055,8 +6735,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46,
-      "inactiveDays": 207.46,
+      "daysInFriendsList": 208.03,
+      "inactiveDays": 208.03,
       "reason": "no_contribution_data"
     },
     {
@@ -7067,8 +6747,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.46,
-      "inactiveDays": 207.46,
+      "daysInFriendsList": 208.03,
+      "inactiveDays": 208.03,
       "reason": "no_contribution_data"
     },
     {
@@ -7079,8 +6759,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 207.23,
-      "inactiveDays": 207.23,
+      "daysInFriendsList": 207.79,
+      "inactiveDays": 207.79,
       "reason": "no_contribution_data"
     },
     {
@@ -7091,8 +6771,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 206.97,
-      "inactiveDays": 206.97,
+      "daysInFriendsList": 207.54,
+      "inactiveDays": 207.54,
       "reason": "no_contribution_data"
     },
     {
@@ -7103,8 +6783,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 206.47,
-      "inactiveDays": 206.47,
+      "daysInFriendsList": 207.03,
+      "inactiveDays": 207.03,
       "reason": "no_contribution_data"
     },
     {
@@ -7115,8 +6795,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 204.97,
-      "inactiveDays": 204.97,
+      "daysInFriendsList": 205.53,
+      "inactiveDays": 205.53,
       "reason": "no_contribution_data"
     },
     {
@@ -7127,8 +6807,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 204.71,
-      "inactiveDays": 204.71,
+      "daysInFriendsList": 205.28,
+      "inactiveDays": 205.28,
       "reason": "no_contribution_data"
     },
     {
@@ -7139,8 +6819,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 204.25,
-      "inactiveDays": 204.25,
+      "daysInFriendsList": 204.81,
+      "inactiveDays": 204.81,
       "reason": "no_contribution_data"
     },
     {
@@ -7151,8 +6831,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 203.97,
-      "inactiveDays": 203.97,
+      "daysInFriendsList": 204.53,
+      "inactiveDays": 204.53,
       "reason": "no_contribution_data"
     },
     {
@@ -7163,8 +6843,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 202.7,
-      "inactiveDays": 202.7,
+      "daysInFriendsList": 203.26,
+      "inactiveDays": 203.26,
       "reason": "no_contribution_data"
     },
     {
@@ -7175,8 +6855,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 198.25,
-      "inactiveDays": 198.25,
+      "daysInFriendsList": 198.81,
+      "inactiveDays": 198.81,
       "reason": "no_contribution_data"
     },
     {
@@ -7187,8 +6867,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.98,
-      "inactiveDays": 195.98,
+      "daysInFriendsList": 196.54,
+      "inactiveDays": 196.54,
       "reason": "no_contribution_data"
     },
     {
@@ -7199,8 +6879,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.98,
-      "inactiveDays": 195.98,
+      "daysInFriendsList": 196.54,
+      "inactiveDays": 196.54,
       "reason": "no_contribution_data"
     },
     {
@@ -7211,8 +6891,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.72,
-      "inactiveDays": 195.72,
+      "daysInFriendsList": 196.28,
+      "inactiveDays": 196.28,
       "reason": "no_contribution_data"
     },
     {
@@ -7223,8 +6903,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.72,
-      "inactiveDays": 195.72,
+      "daysInFriendsList": 196.28,
+      "inactiveDays": 196.28,
       "reason": "no_contribution_data"
     },
     {
@@ -7235,8 +6915,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 195.24,
-      "inactiveDays": 195.24,
+      "daysInFriendsList": 195.8,
+      "inactiveDays": 195.8,
       "reason": "no_contribution_data"
     },
     {
@@ -7247,8 +6927,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 193.7,
-      "inactiveDays": 193.7,
+      "daysInFriendsList": 194.26,
+      "inactiveDays": 194.26,
       "reason": "no_contribution_data"
     },
     {
@@ -7259,8 +6939,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 189.97,
-      "inactiveDays": 189.97,
+      "daysInFriendsList": 190.53,
+      "inactiveDays": 190.53,
       "reason": "no_contribution_data"
     },
     {
@@ -7271,8 +6951,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 188.97,
-      "inactiveDays": 188.97,
+      "daysInFriendsList": 189.53,
+      "inactiveDays": 189.53,
       "reason": "no_contribution_data"
     },
     {
@@ -7283,8 +6963,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 186.97,
-      "inactiveDays": 186.97,
+      "daysInFriendsList": 187.53,
+      "inactiveDays": 187.53,
       "reason": "no_contribution_data"
     },
     {
@@ -7295,8 +6975,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 179.24,
-      "inactiveDays": 179.24,
+      "daysInFriendsList": 179.8,
+      "inactiveDays": 179.8,
       "reason": "no_contribution_data"
     },
     {
@@ -7307,8 +6987,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 177.5,
-      "inactiveDays": 177.5,
+      "daysInFriendsList": 178.06,
+      "inactiveDays": 178.06,
       "reason": "no_contribution_data"
     },
     {
@@ -7319,8 +6999,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 171.63,
-      "inactiveDays": 171.63,
+      "daysInFriendsList": 172.19,
+      "inactiveDays": 172.19,
       "reason": "no_contribution_data"
     },
     {
@@ -7331,8 +7011,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 171.42,
-      "inactiveDays": 171.42,
+      "daysInFriendsList": 171.99,
+      "inactiveDays": 171.99,
       "reason": "no_contribution_data"
     },
     {
@@ -7343,8 +7023,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 171.42,
-      "inactiveDays": 171.42,
+      "daysInFriendsList": 171.99,
+      "inactiveDays": 171.99,
       "reason": "no_contribution_data"
     },
     {
@@ -7355,8 +7035,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65,
-      "inactiveDays": 170.65,
+      "daysInFriendsList": 171.22,
+      "inactiveDays": 171.22,
       "reason": "no_contribution_data"
     },
     {
@@ -7367,8 +7047,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65,
-      "inactiveDays": 170.65,
+      "daysInFriendsList": 171.22,
+      "inactiveDays": 171.22,
       "reason": "no_contribution_data"
     },
     {
@@ -7379,8 +7059,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65,
-      "inactiveDays": 170.65,
+      "daysInFriendsList": 171.22,
+      "inactiveDays": 171.22,
       "reason": "no_contribution_data"
     },
     {
@@ -7391,8 +7071,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 170.65,
-      "inactiveDays": 170.65,
+      "daysInFriendsList": 171.22,
+      "inactiveDays": 171.22,
       "reason": "no_contribution_data"
     },
     {
@@ -7403,8 +7083,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 168.57,
-      "inactiveDays": 168.57,
+      "daysInFriendsList": 169.13,
+      "inactiveDays": 169.13,
       "reason": "no_contribution_data"
     },
     {
@@ -7415,8 +7095,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 168.37,
-      "inactiveDays": 168.37,
+      "daysInFriendsList": 168.93,
+      "inactiveDays": 168.93,
       "reason": "no_contribution_data"
     },
     {
@@ -7427,8 +7107,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 167.39,
-      "inactiveDays": 167.39,
+      "daysInFriendsList": 167.96,
+      "inactiveDays": 167.96,
       "reason": "no_contribution_data"
     },
     {
@@ -7439,8 +7119,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 167.19,
-      "inactiveDays": 167.19,
+      "daysInFriendsList": 167.75,
+      "inactiveDays": 167.75,
       "reason": "no_contribution_data"
     },
     {
@@ -7451,8 +7131,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 166.87,
-      "inactiveDays": 166.87,
+      "daysInFriendsList": 167.44,
+      "inactiveDays": 167.44,
       "reason": "no_contribution_data"
     },
     {
@@ -7463,8 +7143,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 165.38,
-      "inactiveDays": 165.38,
+      "daysInFriendsList": 165.94,
+      "inactiveDays": 165.94,
       "reason": "no_contribution_data"
     },
     {
@@ -7475,8 +7155,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 165.19,
-      "inactiveDays": 165.19,
+      "daysInFriendsList": 165.76,
+      "inactiveDays": 165.76,
       "reason": "no_contribution_data"
     },
     {
@@ -7487,8 +7167,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 164.4,
-      "inactiveDays": 164.4,
+      "daysInFriendsList": 164.97,
+      "inactiveDays": 164.97,
       "reason": "no_contribution_data"
     },
     {
@@ -7499,8 +7179,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 164.4,
-      "inactiveDays": 164.4,
+      "daysInFriendsList": 164.97,
+      "inactiveDays": 164.97,
       "reason": "no_contribution_data"
     },
     {
@@ -7511,8 +7191,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 163.45,
-      "inactiveDays": 163.45,
+      "daysInFriendsList": 164.01,
+      "inactiveDays": 164.01,
       "reason": "no_contribution_data"
     },
     {
@@ -7523,8 +7203,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 163.45,
-      "inactiveDays": 163.45,
+      "daysInFriendsList": 164.01,
+      "inactiveDays": 164.01,
       "reason": "no_contribution_data"
     },
     {
@@ -7535,8 +7215,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 163.22,
-      "inactiveDays": 163.22,
+      "daysInFriendsList": 163.78,
+      "inactiveDays": 163.78,
       "reason": "no_contribution_data"
     },
     {
@@ -7547,8 +7227,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 159.88,
-      "inactiveDays": 159.88,
+      "daysInFriendsList": 160.44,
+      "inactiveDays": 160.44,
       "reason": "no_contribution_data"
     },
     {
@@ -7559,8 +7239,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 158.88,
-      "inactiveDays": 158.88,
+      "daysInFriendsList": 159.44,
+      "inactiveDays": 159.44,
       "reason": "no_contribution_data"
     },
     {
@@ -7571,8 +7251,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 157.44,
-      "inactiveDays": 157.44,
+      "daysInFriendsList": 158.01,
+      "inactiveDays": 158.01,
       "reason": "no_contribution_data"
     },
     {
@@ -7583,8 +7263,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 155.45,
-      "inactiveDays": 155.45,
+      "daysInFriendsList": 156.01,
+      "inactiveDays": 156.01,
       "reason": "no_contribution_data"
     },
     {
@@ -7595,8 +7275,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 154.86,
-      "inactiveDays": 154.86,
+      "daysInFriendsList": 155.42,
+      "inactiveDays": 155.42,
       "reason": "no_contribution_data"
     },
     {
@@ -7607,8 +7287,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 152.21,
-      "inactiveDays": 152.21,
+      "daysInFriendsList": 152.77,
+      "inactiveDays": 152.77,
       "reason": "no_contribution_data"
     },
     {
@@ -7619,8 +7299,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 150.87,
-      "inactiveDays": 150.87,
+      "daysInFriendsList": 151.44,
+      "inactiveDays": 151.44,
       "reason": "no_contribution_data"
     },
     {
@@ -7631,8 +7311,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 149.88,
-      "inactiveDays": 149.88,
+      "daysInFriendsList": 150.44,
+      "inactiveDays": 150.44,
       "reason": "no_contribution_data"
     },
     {
@@ -7643,8 +7323,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 148.21,
-      "inactiveDays": 148.21,
+      "daysInFriendsList": 148.78,
+      "inactiveDays": 148.78,
       "reason": "no_contribution_data"
     },
     {
@@ -7655,8 +7335,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 147.86,
-      "inactiveDays": 147.86,
+      "daysInFriendsList": 148.42,
+      "inactiveDays": 148.42,
       "reason": "no_contribution_data"
     },
     {
@@ -7667,8 +7347,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 147.61,
-      "inactiveDays": 147.61,
+      "daysInFriendsList": 148.17,
+      "inactiveDays": 148.17,
       "reason": "no_contribution_data"
     },
     {
@@ -7679,8 +7359,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 143.64,
-      "inactiveDays": 143.64,
+      "daysInFriendsList": 144.21,
+      "inactiveDays": 144.21,
       "reason": "no_contribution_data"
     },
     {
@@ -7691,8 +7371,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 139.65,
-      "inactiveDays": 139.65,
+      "daysInFriendsList": 140.21,
+      "inactiveDays": 140.21,
       "reason": "no_contribution_data"
     },
     {
@@ -7703,8 +7383,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 135.93,
-      "inactiveDays": 135.93,
+      "daysInFriendsList": 136.49,
+      "inactiveDays": 136.49,
       "reason": "no_contribution_data"
     },
     {
@@ -7715,8 +7395,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.46,
-      "inactiveDays": 132.46,
+      "daysInFriendsList": 133.02,
+      "inactiveDays": 133.02,
       "reason": "no_contribution_data"
     },
     {
@@ -7727,8 +7407,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.46,
-      "inactiveDays": 132.46,
+      "daysInFriendsList": 133.02,
+      "inactiveDays": 133.02,
       "reason": "no_contribution_data"
     },
     {
@@ -7739,8 +7419,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.46,
-      "inactiveDays": 132.46,
+      "daysInFriendsList": 133.02,
+      "inactiveDays": 133.02,
       "reason": "no_contribution_data"
     },
     {
@@ -7751,8 +7431,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 132.22,
-      "inactiveDays": 132.22,
+      "daysInFriendsList": 132.78,
+      "inactiveDays": 132.78,
       "reason": "no_contribution_data"
     },
     {
@@ -7763,8 +7443,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 131.45,
-      "inactiveDays": 131.45,
+      "daysInFriendsList": 132.02,
+      "inactiveDays": 132.02,
       "reason": "no_contribution_data"
     },
     {
@@ -7775,8 +7455,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 130.45,
-      "inactiveDays": 130.45,
+      "daysInFriendsList": 131.02,
+      "inactiveDays": 131.02,
       "reason": "no_contribution_data"
     },
     {
@@ -7787,8 +7467,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 130.45,
-      "inactiveDays": 130.45,
+      "daysInFriendsList": 131.02,
+      "inactiveDays": 131.02,
       "reason": "no_contribution_data"
     },
     {
@@ -7799,8 +7479,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 127.25,
-      "inactiveDays": 127.25,
+      "daysInFriendsList": 127.81,
+      "inactiveDays": 127.81,
       "reason": "no_contribution_data"
     },
     {
@@ -7811,8 +7491,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 126.95,
-      "inactiveDays": 126.95,
+      "daysInFriendsList": 127.51,
+      "inactiveDays": 127.51,
       "reason": "no_contribution_data"
     },
     {
@@ -7823,8 +7503,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.95,
-      "inactiveDays": 125.95,
+      "daysInFriendsList": 126.52,
+      "inactiveDays": 126.52,
       "reason": "no_contribution_data"
     },
     {
@@ -7835,8 +7515,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.48,
-      "inactiveDays": 125.48,
+      "daysInFriendsList": 126.04,
+      "inactiveDays": 126.04,
       "reason": "no_contribution_data"
     },
     {
@@ -7847,8 +7527,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.48,
-      "inactiveDays": 125.48,
+      "daysInFriendsList": 126.04,
+      "inactiveDays": 126.04,
       "reason": "no_contribution_data"
     },
     {
@@ -7859,8 +7539,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 125.24,
-      "inactiveDays": 125.24,
+      "daysInFriendsList": 125.8,
+      "inactiveDays": 125.8,
       "reason": "no_contribution_data"
     },
     {
@@ -7871,8 +7551,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 124.95,
-      "inactiveDays": 124.95,
+      "daysInFriendsList": 125.51,
+      "inactiveDays": 125.51,
       "reason": "no_contribution_data"
     },
     {
@@ -7883,8 +7563,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 124.48,
-      "inactiveDays": 124.48,
+      "daysInFriendsList": 125.04,
+      "inactiveDays": 125.04,
       "reason": "no_contribution_data"
     },
     {
@@ -7895,8 +7575,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 123.73,
-      "inactiveDays": 123.73,
+      "daysInFriendsList": 124.3,
+      "inactiveDays": 124.3,
       "reason": "no_contribution_data"
     },
     {
@@ -7907,8 +7587,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 123.48,
-      "inactiveDays": 123.48,
+      "daysInFriendsList": 124.04,
+      "inactiveDays": 124.04,
       "reason": "no_contribution_data"
     },
     {
@@ -7919,8 +7599,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 123.24,
-      "inactiveDays": 123.24,
+      "daysInFriendsList": 123.8,
+      "inactiveDays": 123.8,
       "reason": "no_contribution_data"
     },
     {
@@ -7931,8 +7611,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 122.48,
-      "inactiveDays": 122.48,
+      "daysInFriendsList": 123.04,
+      "inactiveDays": 123.04,
       "reason": "no_contribution_data"
     },
     {
@@ -7943,8 +7623,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 122.48,
-      "inactiveDays": 122.48,
+      "daysInFriendsList": 123.04,
+      "inactiveDays": 123.04,
       "reason": "no_contribution_data"
     },
     {
@@ -7955,8 +7635,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 120.95,
-      "inactiveDays": 120.95,
+      "daysInFriendsList": 121.51,
+      "inactiveDays": 121.51,
       "reason": "no_contribution_data"
     },
     {
@@ -7967,8 +7647,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 120.95,
-      "inactiveDays": 120.95,
+      "daysInFriendsList": 121.51,
+      "inactiveDays": 121.51,
       "reason": "no_contribution_data"
     },
     {
@@ -7979,8 +7659,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 120.25,
-      "inactiveDays": 120.25,
+      "daysInFriendsList": 120.81,
+      "inactiveDays": 120.81,
       "reason": "no_contribution_data"
     },
     {
@@ -7991,8 +7671,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 118.73,
-      "inactiveDays": 118.73,
+      "daysInFriendsList": 119.29,
+      "inactiveDays": 119.29,
       "reason": "no_contribution_data"
     },
     {
@@ -8003,8 +7683,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 117.48,
-      "inactiveDays": 117.48,
+      "daysInFriendsList": 118.04,
+      "inactiveDays": 118.04,
       "reason": "no_contribution_data"
     },
     {
@@ -8015,8 +7695,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 113.8,
-      "inactiveDays": 113.8,
+      "daysInFriendsList": 114.36,
+      "inactiveDays": 114.36,
       "reason": "no_contribution_data"
     },
     {
@@ -8027,8 +7707,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 110.34,
-      "inactiveDays": 110.34,
+      "daysInFriendsList": 110.9,
+      "inactiveDays": 110.9,
       "reason": "no_contribution_data"
     },
     {
@@ -8039,8 +7719,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 103.33,
-      "inactiveDays": 103.33,
+      "daysInFriendsList": 103.9,
+      "inactiveDays": 103.9,
       "reason": "no_contribution_data"
     },
     {
@@ -8051,8 +7731,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 103.16,
-      "inactiveDays": 103.16,
+      "daysInFriendsList": 103.72,
+      "inactiveDays": 103.72,
       "reason": "no_contribution_data"
     },
     {
@@ -8063,8 +7743,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 100.38,
-      "inactiveDays": 100.38,
+      "daysInFriendsList": 100.94,
+      "inactiveDays": 100.94,
       "reason": "no_contribution_data"
     },
     {
@@ -8075,8 +7755,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 99.83,
-      "inactiveDays": 99.83,
+      "daysInFriendsList": 100.39,
+      "inactiveDays": 100.39,
       "reason": "no_contribution_data"
     },
     {
@@ -8087,8 +7767,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12,
-      "inactiveDays": 98.12,
+      "daysInFriendsList": 98.68,
+      "inactiveDays": 98.68,
       "reason": "no_contribution_data"
     },
     {
@@ -8099,8 +7779,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12,
-      "inactiveDays": 98.12,
+      "daysInFriendsList": 98.68,
+      "inactiveDays": 98.68,
       "reason": "no_contribution_data"
     },
     {
@@ -8111,8 +7791,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12,
-      "inactiveDays": 98.12,
+      "daysInFriendsList": 98.68,
+      "inactiveDays": 98.68,
       "reason": "no_contribution_data"
     },
     {
@@ -8123,8 +7803,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 98.12,
-      "inactiveDays": 98.12,
+      "daysInFriendsList": 98.68,
+      "inactiveDays": 98.68,
       "reason": "no_contribution_data"
     },
     {
@@ -8135,8 +7815,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 97.82,
-      "inactiveDays": 97.82,
+      "daysInFriendsList": 98.39,
+      "inactiveDays": 98.39,
       "reason": "no_contribution_data"
     },
     {
@@ -8147,8 +7827,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 96.83,
-      "inactiveDays": 96.83,
+      "daysInFriendsList": 97.39,
+      "inactiveDays": 97.39,
       "reason": "no_contribution_data"
     },
     {
@@ -8159,8 +7839,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 92.16,
-      "inactiveDays": 92.16,
+      "daysInFriendsList": 92.72,
+      "inactiveDays": 92.72,
       "reason": "no_contribution_data"
     },
     {
@@ -8171,8 +7851,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 86.82,
-      "inactiveDays": 86.82,
+      "daysInFriendsList": 87.38,
+      "inactiveDays": 87.38,
       "reason": "no_contribution_data"
     },
     {
@@ -8183,8 +7863,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 79.54,
-      "inactiveDays": 79.54,
+      "daysInFriendsList": 80.1,
+      "inactiveDays": 80.1,
       "reason": "no_contribution_data"
     },
     {
@@ -8195,8 +7875,8 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 72.5,
-      "inactiveDays": 72.5,
+      "daysInFriendsList": 73.07,
+      "inactiveDays": 73.07,
       "reason": "no_contribution_data"
     },
     {
@@ -8207,12 +7887,33 @@
       "lastContributionAt": null,
       "lastContributionType": null,
       "daysSinceLastContribution": null,
-      "daysInFriendsList": 60.53,
-      "inactiveDays": 60.53,
+      "daysInFriendsList": 61.09,
+      "inactiveDays": 61.09,
+      "reason": "no_contribution_data"
+    },
+    {
+      "login": "SnowLeopard919",
+      "htmlUrl": "https://github.com/SnowLeopard919",
+      "githubId": 328950666,
+      "firstSeenMutualAt": "2026-10-23T11:46:06.219Z",
+      "lastContributionAt": null,
+      "lastContributionType": null,
+      "daysSinceLastContribution": null,
+      "daysInFriendsList": 60.1,
+      "inactiveDays": 60.1,
       "reason": "no_contribution_data"
     }
   ],
   "recentFollowerLosses": [
+    {
+      "id": "follower_lost:bloodysuit:2026-12-22T14:14:54.648Z",
+      "type": "follower_lost",
+      "login": "bloodysuit",
+      "htmlUrl": "https://github.com/bloodysuit",
+      "happenedAt": "2026-12-22T14:14:54.648Z",
+      "accountStatus": null,
+      "isDeleted": false
+    },
     {
       "id": "follower_lost:alqsdeuss:2026-12-17T22:12:02.857Z",
       "type": "follower_lost",
@@ -8650,15 +8351,6 @@
       "type": "follower_lost",
       "login": "applecat88",
       "htmlUrl": "https://github.com/applecat88",
-      "happenedAt": "2026-11-17T21:00:04.451Z",
-      "accountStatus": null,
-      "isDeleted": false
-    },
-    {
-      "id": "follower_lost:bepb:2026-11-17T21:00:04.451Z",
-      "type": "follower_lost",
-      "login": "BEPb",
-      "htmlUrl": "https://github.com/BEPb",
       "happenedAt": "2026-11-17T21:00:04.451Z",
       "accountStatus": null,
       "isDeleted": false
