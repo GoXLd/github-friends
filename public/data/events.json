@@ -1,5 +1,12 @@
 [
   {
+    "id": "follower_gained:itzskeetw:2026-12-24T14:07:26.116Z",
+    "type": "follower_gained",
+    "login": "itzskeetw",
+    "htmlUrl": "https://github.com/itzskeetw",
+    "happenedAt": "2026-12-24T14:07:26.116Z"
+  },
+  {
     "id": "follower_gained:thejustas228:2026-12-23T13:57:54.835Z",
     "type": "follower_gained",
     "login": "TheJustas228",
@@ -9529,29 +9536,6 @@
     "login": "Franciele-Santos-Silva",
     "htmlUrl": "https://github.com/Franciele-Santos-Silva",
     "happenedAt": "2026-09-25T17:16:35.656Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:claboran:2026-09-25T11:56:31.205Z",
-    "type": "follower_gained",
-    "login": "claboran",
-    "htmlUrl": "https://github.com/claboran",
-    "happenedAt": "2026-09-25T11:56:31.205Z"
-  },
-  {
-    "id": "follower_gained:riddlesrosehearts:2026-09-25T11:56:31.205Z",
-    "type": "follower_gained",
-    "login": "RIDDLESROSEHEARTS",
-    "htmlUrl": "https://github.com/RIDDLESROSEHEARTS",
-    "happenedAt": "2026-09-25T11:56:31.205Z"
-  },
-  {
-    "id": "follower_lost:roseheartss:2026-09-25T11:56:31.205Z",
-    "type": "follower_lost",
-    "login": "Roseheartss",
-    "htmlUrl": "https://github.com/Roseheartss",
-    "happenedAt": "2026-09-25T11:56:31.205Z",
     "accountStatus": null,
     "isDeleted": false
   }
