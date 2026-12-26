@@ -9605,21 +9605,5 @@
     "happenedAt": "2026-09-28T23:20:00.901Z",
     "accountStatus": "deleted",
     "isDeleted": true
-  },
-  {
-    "id": "follower_gained:softvision108:2026-09-27T21:24:30.535Z",
-    "type": "follower_gained",
-    "login": "softvision108",
-    "htmlUrl": "https://github.com/softvision108",
-    "happenedAt": "2026-09-27T21:24:30.535Z"
-  },
-  {
-    "id": "follower_lost:christianr108:2026-09-27T21:24:30.535Z",
-    "type": "follower_lost",
-    "login": "christianr108",
-    "htmlUrl": "https://github.com/christianr108",
-    "happenedAt": "2026-09-27T21:24:30.535Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
