@@ -1,5 +1,30 @@
 [
   {
+    "id": "follower_gained:rafael0907:2026-12-27T22:24:16.305Z",
+    "type": "follower_gained",
+    "login": "rafael0907",
+    "htmlUrl": "https://github.com/rafael0907",
+    "happenedAt": "2026-12-27T22:24:16.305Z"
+  },
+  {
+    "id": "follower_lost:meta-success-1:2026-12-27T22:24:16.305Z",
+    "type": "follower_lost",
+    "login": "meta-success-1",
+    "htmlUrl": "https://github.com/meta-success-1",
+    "happenedAt": "2026-12-27T22:24:16.305Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:vd171:2026-12-27T22:24:16.305Z",
+    "type": "follower_lost",
+    "login": "VD171",
+    "htmlUrl": "https://github.com/VD171",
+    "happenedAt": "2026-12-27T22:24:16.305Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_gained:pwppies:2026-12-27T13:30:12.424Z",
     "type": "follower_gained",
     "login": "pwppies",
