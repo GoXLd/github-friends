@@ -1,6 +1,6 @@
 {
-  "snapshotId": "2026-12-30T06-42-32-737Z",
-  "generatedAt": "2026-12-30T06:42:32.737Z",
+  "snapshotId": "2026-12-30T23-01-26-257Z",
+  "generatedAt": "2026-12-30T23:01:26.257Z",
   "username": "GoXLd",
   "followers": [
     {
@@ -1807,6 +1807,11 @@
       "id": 250153972,
       "login": "krishdvsetti",
       "htmlUrl": "https://github.com/krishdvsetti"
+    },
+    {
+      "id": 93780359,
+      "login": "kspinfps",
+      "htmlUrl": "https://github.com/kspinfps"
     },
     {
       "id": 277543146,
@@ -4346,11 +4351,6 @@
       "htmlUrl": "https://github.com/larpishere"
     },
     {
-      "id": 18321252,
-      "login": "LauraGPT",
-      "htmlUrl": "https://github.com/LauraGPT"
-    },
-    {
       "id": 9689517,
       "login": "lddgithub",
       "htmlUrl": "https://github.com/lddgithub"
@@ -5136,6 +5136,11 @@
       "htmlUrl": "https://github.com/zhenyuanzhou"
     },
     {
+      "id": 18321252,
+      "login": "zhifu-gao",
+      "htmlUrl": "https://github.com/zhifu-gao"
+    },
+    {
       "id": 89564922,
       "login": "zhouyizhuo",
       "htmlUrl": "https://github.com/zhouyizhuo"
@@ -5152,7 +5157,7 @@
     }
   ],
   "counts": {
-    "followers": 693,
+    "followers": 694,
     "following": 336
   }
 }

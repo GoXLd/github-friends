@@ -1,5 +1,28 @@
 [
   {
+    "id": "follower_gained:kspinfps:2026-12-30T23:01:26.257Z",
+    "type": "follower_gained",
+    "login": "kspinfps",
+    "htmlUrl": "https://github.com/kspinfps",
+    "happenedAt": "2026-12-30T23:01:26.257Z"
+  },
+  {
+    "id": "you_followed:zhifu-gao:2026-12-30T23:01:26.257Z",
+    "type": "you_followed",
+    "login": "zhifu-gao",
+    "htmlUrl": "https://github.com/zhifu-gao",
+    "happenedAt": "2026-12-30T23:01:26.257Z"
+  },
+  {
+    "id": "you_unfollowed:lauragpt:2026-12-30T23:01:26.257Z",
+    "type": "you_unfollowed",
+    "login": "LauraGPT",
+    "htmlUrl": "https://github.com/LauraGPT",
+    "happenedAt": "2026-12-30T23:01:26.257Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_gained:vd171:2026-12-28T22:36:32.659Z",
     "type": "follower_gained",
     "login": "VD171",
@@ -9595,31 +9618,6 @@
     "login": "rvema",
     "htmlUrl": "https://github.com/rvema",
     "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:billiejoearmst:2026-10-01T22:44:36.676Z",
-    "type": "follower_gained",
-    "login": "BILLIEJOEARMST",
-    "htmlUrl": "https://github.com/BILLIEJOEARMST",
-    "happenedAt": "2026-10-01T22:44:36.676Z"
-  },
-  {
-    "id": "follower_lost:b1lliej0e:2026-10-01T22:44:36.676Z",
-    "type": "follower_lost",
-    "login": "B1LLIEJ0E",
-    "htmlUrl": "https://github.com/B1LLIEJ0E",
-    "happenedAt": "2026-10-01T22:44:36.676Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_lost:kgeminicdev:2026-10-01T22:44:36.676Z",
-    "type": "follower_lost",
-    "login": "kgeminicdev",
-    "htmlUrl": "https://github.com/kgeminicdev",
-    "happenedAt": "2026-10-01T22:44:36.676Z",
     "accountStatus": null,
     "isDeleted": false
   }
