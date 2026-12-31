@@ -1,5 +1,14 @@
 [
   {
+    "id": "follower_lost:advait251206:2026-12-31T19:56:48.809Z",
+    "type": "follower_lost",
+    "login": "Advait251206",
+    "htmlUrl": "https://github.com/Advait251206",
+    "happenedAt": "2026-12-31T19:56:48.809Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_gained:kspinfps:2026-12-30T23:01:26.257Z",
     "type": "follower_gained",
     "login": "kspinfps",
@@ -9521,103 +9530,6 @@
     "login": "selengr",
     "htmlUrl": "https://github.com/selengr",
     "happenedAt": "2026-10-02T22:18:27.430Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:bhaizy:2026-10-02T12:44:45.793Z",
-    "type": "follower_gained",
-    "login": "bhaizy",
-    "htmlUrl": "https://github.com/bhaizy",
-    "happenedAt": "2026-10-02T12:44:45.793Z"
-  },
-  {
-    "id": "you_unfollowed:automobileenthusiast:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "AutomobileEnthusiast",
-    "htmlUrl": "https://github.com/AutomobileEnthusiast",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:bananaboy1204:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "bananaboy1204",
-    "htmlUrl": "https://github.com/bananaboy1204",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:bkoncak1:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "bkoncak1",
-    "htmlUrl": "https://github.com/bkoncak1",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:cristibtz:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "cristibtz",
-    "htmlUrl": "https://github.com/cristibtz",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:daviniapd:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "daviniapd",
-    "htmlUrl": "https://github.com/daviniapd",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:diarraibra:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "DiarraIbra",
-    "htmlUrl": "https://github.com/DiarraIbra",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:jpb17387:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "JPB17387",
-    "htmlUrl": "https://github.com/JPB17387",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:ronknight:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "ronknight",
-    "htmlUrl": "https://github.com/ronknight",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:rootmak404:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "rootmak404",
-    "htmlUrl": "https://github.com/rootmak404",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "you_unfollowed:rvema:2026-10-02T12:44:45.793Z",
-    "type": "you_unfollowed",
-    "login": "rvema",
-    "htmlUrl": "https://github.com/rvema",
-    "happenedAt": "2026-10-02T12:44:45.793Z",
     "accountStatus": null,
     "isDeleted": false
   }
