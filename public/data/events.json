@@ -1,5 +1,39 @@
 [
   {
+    "id": "follower_gained:sphinxzerd:2027-01-01T07:06:50.389Z",
+    "type": "follower_gained",
+    "login": "sphinxzerd",
+    "htmlUrl": "https://github.com/sphinxzerd",
+    "happenedAt": "2027-01-01T07:06:50.389Z"
+  },
+  {
+    "id": "follower_lost:chunguslord123:2027-01-01T07:06:50.389Z",
+    "type": "follower_lost",
+    "login": "ChungusLord123",
+    "htmlUrl": "https://github.com/ChungusLord123",
+    "happenedAt": "2027-01-01T07:06:50.389Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "follower_lost:electroshocktherapy:2027-01-01T07:06:50.389Z",
+    "type": "follower_lost",
+    "login": "electroshocktherapy",
+    "htmlUrl": "https://github.com/electroshocktherapy",
+    "happenedAt": "2027-01-01T07:06:50.389Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
+    "id": "you_unfollowed:deathblock:2027-01-01T07:06:50.389Z",
+    "type": "you_unfollowed",
+    "login": "deathblock",
+    "htmlUrl": "https://github.com/deathblock",
+    "happenedAt": "2027-01-01T07:06:50.389Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_lost:advait251206:2026-12-31T19:56:48.809Z",
     "type": "follower_lost",
     "login": "Advait251206",
@@ -9507,30 +9541,5 @@
     "happenedAt": "2026-10-03T11:45:14.132Z",
     "accountStatus": "deleted",
     "isDeleted": true
-  },
-  {
-    "id": "follower_lost:guevarastian:2026-10-03T05:24:19.308Z",
-    "type": "follower_lost",
-    "login": "guevaraStian",
-    "htmlUrl": "https://github.com/guevaraStian",
-    "happenedAt": "2026-10-03T05:24:19.308Z",
-    "accountStatus": null,
-    "isDeleted": false
-  },
-  {
-    "id": "follower_gained:ehsanshahbazii:2026-10-02T22:18:27.430Z",
-    "type": "follower_gained",
-    "login": "EhsanShahbazii",
-    "htmlUrl": "https://github.com/EhsanShahbazii",
-    "happenedAt": "2026-10-02T22:18:27.430Z"
-  },
-  {
-    "id": "follower_lost:selengr:2026-10-02T22:18:27.430Z",
-    "type": "follower_lost",
-    "login": "selengr",
-    "htmlUrl": "https://github.com/selengr",
-    "happenedAt": "2026-10-02T22:18:27.430Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
