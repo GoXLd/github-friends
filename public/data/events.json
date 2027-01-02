@@ -1,5 +1,21 @@
 [
   {
+    "id": "follower_gained:gray-stuff:2027-01-02T06:37:58.404Z",
+    "type": "follower_gained",
+    "login": "GRAY-STUFF",
+    "htmlUrl": "https://github.com/GRAY-STUFF",
+    "happenedAt": "2027-01-02T06:37:58.404Z"
+  },
+  {
+    "id": "follower_lost:schizophreniaenmei:2027-01-02T06:37:58.404Z",
+    "type": "follower_lost",
+    "login": "Schizophreniaenmei",
+    "htmlUrl": "https://github.com/Schizophreniaenmei",
+    "happenedAt": "2027-01-02T06:37:58.404Z",
+    "accountStatus": null,
+    "isDeleted": false
+  },
+  {
     "id": "follower_gained:sphinxzerd:2027-01-01T07:06:50.389Z",
     "type": "follower_gained",
     "login": "sphinxzerd",
@@ -9443,21 +9459,5 @@
     "login": "STD-DEEPANSHU",
     "htmlUrl": "https://github.com/STD-DEEPANSHU",
     "happenedAt": "2026-10-04T12:28:20.266Z"
-  },
-  {
-    "id": "follower_gained:splve:2026-10-03T21:23:08.968Z",
-    "type": "follower_gained",
-    "login": "SPlVE",
-    "htmlUrl": "https://github.com/SPlVE",
-    "happenedAt": "2026-10-03T21:23:08.968Z"
-  },
-  {
-    "id": "follower_lost:toritilla:2026-10-03T21:23:08.968Z",
-    "type": "follower_lost",
-    "login": "toritilla",
-    "htmlUrl": "https://github.com/toritilla",
-    "happenedAt": "2026-10-03T21:23:08.968Z",
-    "accountStatus": null,
-    "isDeleted": false
   }
 ]
